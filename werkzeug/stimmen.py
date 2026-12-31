@@ -7,10 +7,9 @@ def n(x):
  return re.sub(r'[^a-zäöü0-9]','',x)
 def trim(x,sr):
  w=int(.01*sr);e=np.convolve(np.abs(x),np.ones(w)/w,'same');k=np.where(e>.008*np.abs(x).max())[0];return x[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)]
-import skript_alt,os
-if not os.path.exists('cache.json'):
- shutil.copytree('vo2','vo_c',dirs_exist_ok=True);json.dump({z[1]+(z[3] or z[2]):f'vo_c/{j:02d}.wav' for j,z in enumerate(skript_alt.S)},open('cache.json','w'))
-CA=json.load(open('cache.json'));D=[]
+import os
+os.makedirs('vo2',exist_ok=True)
+CA={};D=[]
 for i,(sc,w,cap,tx,an,p) in enumerate(ZEILEN):
  sid,sp,pi,eq=R[w];tx=tx or cap;best=(-9,);f=CA.get(w+tx)
  if f:shutil.copy(f,f'vo2/{i:02d}.wav');D.append(sf.info(f).duration);continue
