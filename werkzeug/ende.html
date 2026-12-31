@@ -1,0 +1,21 @@
+const ZT=await(await fetch('zeit.json?'+Math.random())).json();window.INFO=ZT.map(z=>({d:z.d}));const FB={B:'#ff8a8f',M:'#7ff0d6'};const warp=(W,t)=>{for(let i=1;i<W.length;i++)if(t<=W[i][0]){const a=W[i-1],b=W[i];return b[0]==a[0]?b[1]:mix(a[1],b[1],(t-a[0])/(b[0]-a[0]))}return W.at(-1)[1]};
+let cur=-1,curP=-1,upd;const cam=new T.PerspectiveCamera(45,W/H,.1,200);
+function caption(txt,t0,t1,t,col){g2.font='700 82px Poppins';g2.textAlign='left';g2.textBaseline='middle';g2.lineJoin='round';const sp=g2.measureText(' ').width,ws=txt.split(' ').map(x=>[x,g2.measureText(x).width]);const wrap=M=>{const L=[[]];let w=0;for(const x of ws){if(w+x[1]>M&&L.at(-1).length){L.push([]);w=0}L.at(-1).push(x);w+=x[1]+sp}return L};let L=wrap(860);for(let M=850;M>300;M-=10){const q=wrap(M);if(q.length>L.length)break;if(ws.every(x=>x[1]<=M))L=q}
+ const n=txt.length;let c=0;const pk=pr(t,t0,t0+(t1-t0)*.86)*n,sc=mix(.86,1,back(pr(t,t0,t0+.18)));g2.save();g2.translate(W/2,1390);g2.scale(sc,sc);g2.globalAlpha=pr(t,t0,t0+.08);
+ L.forEach((l,i)=>{const tw=l.reduce((a,x)=>a+x[1]+sp,-sp);let x=-tw/2,y=(i-(L.length-1)/2)*102;for(const [s,q] of l){const on=pk>=c&&pk<c+s.length+1;g2.lineWidth=24;g2.strokeStyle='#14121f';g2.strokeText(s,x,y);x+=q+sp;c+=s.length+1}});c=0;
+ L.forEach((l,i)=>{const tw=l.reduce((a,x)=>a+x[1]+sp,-sp);let x=-tw/2,y=(i-(L.length-1)/2)*102;for(const [s,q] of l){const on=pk>=c&&pk<c+s.length+1;g2.fillStyle=on?'#ffd23f':(col||'#fff');g2.fillText(s,x,y);x+=q+sp;c+=s.length+1}});g2.restore()}
+// Aufruf am Schluss: Like, Kommentar, Folgen
+const aufruf=u=>{const k=pr(u,0,.3);g2.fillStyle=`rgba(20,18,31,${.42*k})`;g2.fillRect(0,0,W,H);{const q=back(pr(u,.05,.4));g2.save();g2.translate(W/2,770);g2.scale(q,q);g2.font='700 84px Poppins';const w=g2.measureText('@bloxregel').width+90;g2.fillStyle='#14121f';g2.beginPath();g2.roundRect(-w/2-12,-77,w+24,154,46);g2.fill();g2.fillStyle='#ffd23f';g2.beginPath();g2.roundRect(-w/2,-65,w,130,36);g2.fill();g2.fillStyle='#14121f';g2.textAlign='center';g2.textBaseline='middle';g2.fillText('@bloxregel',0,4);g2.restore()}[['#ff4d55','LIKEN'],['#4da3ff','KOMMENTAR'],['#ffd23f','FOLGEN']].forEach(([c,l],i)=>{const q=back(pr(u,.15+i*.28,.5+i*.28));if(q<=0)return;const x=W/2+(i-1)*278,y=1010,p=1+.05*Math.sin(u*7+i);g2.save();g2.translate(x,y);g2.scale(q*p,q*p);g2.beginPath();g2.arc(0,0,112,0,7);g2.fillStyle='#14121f';g2.fill();g2.beginPath();g2.arc(0,0,97,0,7);g2.fillStyle=c;g2.fill();g2.fillStyle=g2.strokeStyle='#fff';g2.lineWidth=20;g2.lineCap=g2.lineJoin='round';
+ if(i==0){g2.beginPath();g2.moveTo(0,52);g2.bezierCurveTo(-90,-5,-52,-72,0,-28);g2.bezierCurveTo(52,-72,90,-5,0,52);g2.fill()}
+ if(i==1){g2.beginPath();g2.roundRect(-52,-44,104,72,22);g2.fill();g2.beginPath();g2.moveTo(-30,20);g2.lineTo(-34,54);g2.lineTo(4,24);g2.fill();g2.fillStyle=c;[-24,0,24].forEach(d=>{g2.beginPath();g2.arc(d,-8,7.5,0,7);g2.fill()})}
+ if(i==2){g2.strokeStyle='#14121f';g2.beginPath();g2.moveTo(-42,0);g2.lineTo(42,0);g2.moveTo(0,-42);g2.lineTo(0,42);g2.stroke()}
+ g2.font='700 42px Poppins';g2.textAlign='center';g2.textBaseline='middle';g2.lineWidth=16;g2.strokeStyle='#14121f';g2.strokeText(l,0,158);g2.fillStyle='#fff';g2.fillText(l,0,158);g2.restore()})};
+window.frame=(i,f)=>{const s=SC[i],tn=f/FPS,t=warp(ZT[i].w,tn);let p=0;s.parts.forEach((q,j)=>{if(t>=q[0]-1e-6)p=j});if(cur!=i||curP!=p){cur=i;curP=p;upd=s.parts[p][1]()}upd(t);
+ let k=0;s.s.forEach((q,j)=>{if(t>=q[0]-1e-6)k=j});const q=s.s[k],e=s.s[k+1]?.[0]??ZT[i].w.at(-1)[1],u=1-(1-pr(t,q[0],e))**1.6,m=(a,b)=>a.map((v,j)=>mix(v,b[j],u));let sh=0;(s.fx||[]).forEach(([a,b])=>{if(t>=a)sh+=b*Math.exp(-(t-a)*8)});const c=m(q[1],q[3]),l=m(q[2],q[4]);cam.fov=q[5];cam.updateProjectionMatrix();cam.position.set(c[0]+Math.sin(t*70)*sh,c[1]+Math.cos(t*83)*sh,c[2]);
+ // Motiv etwas nach oben, Platz fuer Untertitel
+ const D=Math.hypot(c[0]-l[0],c[1]-l[1],c[2]-l[2]);cam.lookAt(l[0],l[1]-D*.045,l[2]);r.render(S,cam);g2.globalAlpha=1;g2.drawImage(r.domElement,0,0);
+ if(s.black&&t<s.black+.5){g2.fillStyle=`rgba(0,0,0,${1-pr(t,s.black,s.black+.5)})`;g2.fillRect(0,0,W,H)}
+ if(s.cta!=null&&t>=s.cta)aufruf(t-s.cta);
+ ZT[i].c.forEach((c,j)=>{const a=i==0&&j==0?-.2:c.a-.04;if(tn>=a&&tn<c.b)caption(c.x,a,c.b,tn,/^Mit minus eins/.test(c.x)?'#c79bff':FB[c.w])});
+ return out.toDataURL('image/jpeg',.93)};window.done=1;
+</script>

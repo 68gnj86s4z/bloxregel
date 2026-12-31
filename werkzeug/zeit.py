@@ -1,6 +1,6 @@
 from skript import *;import json
 D=json.load(open('dauer.json'));SZ=[]
-for k in range(7):
+for k in range(max(z[0] for z in S)+1):
  t=0;W=[[0,0]];C=[]
  for i,(sc,w,cap,tx,an,p) in enumerate(S):
   if sc!=k:continue

@@ -5,3 +5,5 @@ tts/
 __pycache__/
 t/
 vo*/
+bau*/
+!werkzeug/bau.sh

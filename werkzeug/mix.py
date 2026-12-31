@@ -11,5 +11,5 @@ for q in b:
  tgt=.3 if q else 1.;cur+=(tgt-cur)*(.22 if tgt<cur else .06);o.append(cur)
 g=np.interp(np.arange(N),np.arange(len(o))*480,o)
 out=np.stack([v,v],1)*1.0+bed*(g*.62)[:,None];sf.write('mix.wav',out/max(1,abs(out).max()/.98),sr)
-O='bloxregel-folge-1-zero.mp4'
+O='folge.mp4'
 subprocess.run(['ffmpeg','-y','-loglevel','error','-i','all2.mp4','-i','mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14.5:TP=-1.5:LRA=9,aresample=48000','-c:a','aac','-b:a','256k','-movflags','+faststart',O],check=True)

@@ -1,5 +1,4 @@
-<!DOCTYPE html><meta charset=utf8><style>body{margin:0;font-family:Poppins;font-weight:700}#f{position:relative;overflow:hidden}img{display:block;position:absolute;left:0;top:0;width:100%;height:100%}
-.t{position:absolute;color:#fff;-webkit-text-stroke:34px #14121f;paint-order:stroke;stroke-linejoin:round;line-height:.98;letter-spacing:-3px;text-transform:uppercase}.t b{color:#ffd23f}.t i{font-style:normal;color:#ff4d55}</style><div id=f></div>
+<!DOCTYPE html><meta charset=utf8><style>body{margin:0;background:#000;font-family:Poppins;font-weight:700}canvas{display:block}</style><b style="position:absolute;opacity:0">0</b>
 <script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
 <script type=module>
 import * as T from 'three';
@@ -13,7 +12,7 @@ const box=(w,h,d,c,x=0,y=0,z=0,p=S,o={})=>{const m=new T.Mesh(new T.BoxGeometry(
 const glow=(c,i=1)=>({emissive:c,emissiveIntensity:i});
 function tex(w,h,f){const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'));const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t}
 function sign(txt,w,h,x,y,z,bg,fg,size=90,p=S,tr=false){const t=tex(w*150,h*150,g=>{if(!tr){g.fillStyle=bg;g.fillRect(0,0,9999,9999)}g.fillStyle=fg;g.font=`700 ${size}px Poppins`;g.textAlign='center';g.textBaseline='middle';const L=txt.split('|');L.forEach((l,i)=>g.fillText(l,w*75,h*75+(i-(L.length-1)/2)*size*1.15))});const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:t,toneMapped:false,transparent:tr}));m.position.set(x,y,z);p.add(m);return m}
-const NC={};const ntex=(n,c)=>NC[n+c]??=tex(600,240,g=>{g.font='700 170px Poppins';g.textAlign='center';g.textBaseline='middle';g.lineWidth=32;g.lineJoin='round';g.strokeStyle='#14121f';g.strokeText(n,300,125);g.fillStyle=c;g.fillText(n,300,125)});
+const NC={};const ntex=(n,c)=>NC[n+c]??=tex(600,240,g=>{g.font=`700 ${n.length>5?132:170}px Poppins`;g.textAlign='center';g.textBaseline='middle';g.lineWidth=32;g.lineJoin='round';g.strokeStyle='#14121f';g.strokeText(n,300,125);g.fillStyle=c;g.fillText(n,300,125)});
 const YEL='#ffe066',RED='#ff4d55';
 function num(n,p,y,s=1){const m=new T.Sprite(new T.SpriteMaterial({map:ntex(n,n==='0'?RED:YEL),toneMapped:false,fog:false,transparent:true}));m.scale.set(2.5*s,s,1);m.position.y=y;m.renderOrder=9;m.userData.s=s;p.add(m);return m}
 const setN=(m,n,c)=>{m.material.map=ntex(n,c)};
@@ -62,18 +61,3 @@ function house(x,z,c,rc){const g=new T.Group();g.position.set(x,0,z);S.add(g);[-
  return{g,d,win,inn,lit:k=>{win.forEach(w=>{w.material.emissiveIntensity=k*1.3;w.material.color.set(k>.3?'#ffd98a':'#26304d')});inn.material.emissiveIntensity=k*.9}}}
 const lantern=a=>q=>{const g=new T.Group();g.position.set(0,-1.8,0);g.rotation.x=a;q.add(g);box(.75,.95,.75,'#ffd36b',0,-.75,.1,g,glow('#ffb52e',1.6)).castShadow=false;box(.95,.16,.95,'#33211a',0,-.24,.1,g);box(.95,.16,.95,'#33211a',0,-1.26,.1,g);box(.1,.5,.1,'#33211a',0,0,.1,g)};
 const mv=(a,x0,x1,z0,z1,k)=>{a.position.x=mix(x0,x1,k);a.position.z=mix(z0,z1,k)};
-
-const V=location.search=='?v',w=V?1080:1280,h=V?1920:720;f.style.width=w+'px';f.style.height=h+'px';
-r.setSize(w*2,h*2,false);
-world('#ffc93a',2.1,['#fff1d6',3],[-9,16,16],null);
-S.background=tex(w,h,g=>{const cx=V?540:900,cy=V?1050:330,q=g.createRadialGradient(cx,cy,40,cx,cy,V?1200:900);q.addColorStop(0,'#fff07a');q.addColorStop(1,'#ff7a1c');g.fillStyle=q;g.fillRect(0,0,w,h);g.fillStyle='rgba(255,255,255,.2)';for(let i=0;i<16;i++){const a=i*PI/8;g.beginPath();g.moveTo(cx,cy);g.lineTo(cx+2500*Math.cos(a),cy+2500*Math.sin(a));g.lineTo(cx+2500*Math.cos(a+.19),cy+2500*Math.sin(a+.19));g.fill()}});
-const big=(a,k)=>{const d=a.userData.hd;d.scale.setScalar(k);d.position.y=4+.62*k;a.userData.n.position.y=4+1.28*k+.75;return a};
-if(V){const a=big(Z({x:.2,z:2,f:'shock',r:-.06,ns:2.5,L:[-.3,.2],R:[-.3,.2]}),1.9);a.userData.n.position.y+=.55;
- const y=big(Y({x:-3.05,z:-3,r:.35,s:.8,ns:1.35,L:[0,.05]}),1.5),k=big(hero({...P[3],n:'4.310',f:'laugh',x:3.05,z:-3,r:-.35,s:.8,ns:1.35,R:[0,.05]}),1.5);y.userData.n.position.y+=1.25;[a,y,k].forEach(q=>q.userData.fm.material.map=face(q.userData.o.zero?'shock':q==y?'smug':'laugh',0,1));}
-else{const a=big(Z({x:3,z:2,f:'shock',r:-.12,ns:1.9,L:[-.3,.2],R:[-.3,.2]}),1.9);a.userData.n.position.y+=.15;const y=big(Y({x:7.2,z:-1.4,r:-.45,s:.86,ns:1.15}),1.4);y.userData.fm.material.map=face('smug',0,0);a.userData.fm.material.map=face('shock',0,0)}
-const cam=new T.PerspectiveCamera(V?40:28,w/h,.1,200);if(V){cam.position.set(0,6.6,17.5);cam.lookAt(0,6.55,0)}else{cam.position.set(0,6.4,18);cam.lookAt(0,5.75,0)}
-r.render(S,cam);const im=new Image();im.src=r.domElement.toDataURL();await im.decode();f.append(im);
-const t=(html,css)=>{const d=document.createElement('div');d.className='t';d.innerHTML=html;d.style.cssText=css;f.append(d)};
-if(V){t('Alle haben<br>eine Zahl','left:0;right:0;top:296px;text-align:center;font-size:146px;word-spacing:14px');t('Meine ist <i>0</i>','left:0;right:0;top:1478px;text-align:center;font-size:150px;word-spacing:14px')}
-else{t('Jeder hat<br>eine Zahl','left:52px;top:150px;font-size:104px;-webkit-text-stroke-width:28px');t('Meine<br>ist <i>0</i>','left:52px;top:410px;font-size:128px;-webkit-text-stroke-width:30px')}
-window.done=1;</script>

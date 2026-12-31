@@ -4,7 +4,7 @@ mode=sys.argv[1]
 with P() as p:
  b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
  g=b.new_page(viewport={'width':1080,'height':1920});g.on('pageerror',lambda e:print('ERR',e,flush=True))
- g.goto('http://localhost:8123/film2.html');g.wait_for_function('window.done',timeout=60000)
+ g.goto('http://localhost:8123/film.html');g.wait_for_function('window.done',timeout=60000)
  info=g.evaluate('INFO')
  fr=lambda i,f:base64.b64decode(g.evaluate('([i,f])=>frame(i,f)',[i,f]).split(',')[1])
  if mode=='test':
