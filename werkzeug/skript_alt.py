@@ -1,0 +1,25 @@
+# (Szene, Sprecher, Untertitel, gesprochener Text, Anker[(Anteil der Zeile, alte Animationszeit)], Pause davor)
+S=[
+(0,'Z','In dieser Welt wird jeder mit einer Zahl über dem Kopf geboren.',None,[(0,.1),(1,3.5)],.1),
+(0,'Z','Keiner kennt ihre Bedeutung.',None,[(0,3.72),(1,5.4)],.18),
+(0,'Z','Und meine war null!',None,[(0,5.7),(.62,6.5),(1,7.4)],.3),
+(1,'Z','In der Schule zählte nur eins: Wer hat die höchste Zahl?',None,[(0,.15),(1,3.0)],.3),
+(1,'Z','Neben mir wollte keiner sitzen.',None,[(0,3.2),(1,5.3)],.2),
+(1,'Z','Bis Mia kam. Eine 57.','Bis Mia kam. Eine Siebenundfünfzig.',[(0,5.75),(1,7.9)],.35),
+(2,'Z','Der Bürgermeister hatte 9.999.','Der Bürgermeister hatte neuntausendneunhundertneunundneunzig!',[(0,.1),(1,2.75)],.3),
+(2,'B','„Unter tausend? Raus aus meiner Stadt!“','Unter tausend? Raus aus meiner Stadt!',[(0,3.0),(1,5.8)],.2),
+(2,'Z','Alle haben gelacht. Also gingen wir.',None,[(0,6.25),(1,8.6)],.3),
+(3,'Z','Doch in dieser Nacht fiel der Strom aus.',None,[(0,.05),(.72,.9),(1,2.0)],.4),
+(3,'Z','Die hohen Zahlen schlossen sich ein.',None,[(0,2.55),(1,4.5)],.25),
+(3,'Z','Ich hatte nur eine Laterne.',None,[(0,5.35),(1,7.4)],.2),
+(3,'Z','Also klopfte ich an jede einzelne Tür.',None,[(0,7.9),(1,9.6)],.2),
+(4,'Z','Dann fand Mia etwas, das keiner sehen sollte.',None,[(0,.1),(1,2.9)],.45),
+(4,'M','„Zero! Wir lagen alle falsch!“','Zero! Wir lagen alle falsch!',[(0,3.3),(1,6.2)],.25),
+(4,'M','„Die Zahl zeigt, wie viele Menschen dich vergessen!“','Die Zahl zeigt, wie viele Menschen dich vergessen!',[(0,6.92),(.72,8.5),(1,9.1)],.35),
+(5,'Z','Den Bürgermeister? Den kennt heute keiner mehr.',None,[(0,.1),(1,3.2)],1.15),
+(5,'Z','Und mich?',None,[(0,3.45),(1,4.8)],.3),
+(5,'Z','Null Menschen haben mich vergessen.',None,[(0,5.25),(1,7.9)],.35),
+(6,'Z','Aber letzte Nacht wurde ein Baby geboren.',None,[(0,.75),(1,3.0)],.9),
+(6,'Z','Mit minus eins.',None,[(0,3.42),(1,4.6)],.4),
+(6,'Z','Was bedeutet das?',None,[(0,4.75),(1,5.9)],.35)]
+ALT_ENDE=[9.0,8.8,9.3,11.0,11.2,9.2,6.2];AUSKLANG=[.4,.45,.3,.75,.95,.6,.7]

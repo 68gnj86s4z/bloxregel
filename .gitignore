@@ -1,0 +1,7 @@
+node_modules/
+tts/
+*.wav
+*.mp4
+__pycache__/
+t/
+vo*/
