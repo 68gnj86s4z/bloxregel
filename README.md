@@ -1,4 +1,4 @@
-# BloxRegel
+# ZeroRule
 
 Animierte Block-Storys: eine Welt, eine seltsame Regel.
 
