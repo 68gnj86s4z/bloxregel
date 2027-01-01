@@ -46,7 +46,7 @@ def boom(d=1.6):t=T(d);return np.tanh(2*np.sin(2*np.pi*(42*t+6*(1-np.exp(-t*14))
 def bell(m,d=1.6):t=T(d);f=m2f(m);return(np.sin(2*np.pi*f*t)+.5*np.sin(2*np.pi*2.76*f*t)*np.exp(-t*5))*np.exp(-t*3.2)
 def step():t=T(.08);return filt(noise(.08),900)*np.exp(-t*50)
 def thud(f=95,d=.3):t=T(d);return(np.sin(2*np.pi*f*t)*np.exp(-t*18)+.5*filt(noise(d),700)*np.exp(-t*35))
-def fade(x,a=.3,b=.6):t=T(len(x)/SR)[:len(x)];d=len(x)/SR;return x*np.minimum(1,t/a)*np.minimum(1,np.maximum(0,d-t)/b)
+def fade(x,a=.3,b=.6):t=np.arange(len(x))/SR;d=len(x)/SR;return x*np.minimum(1,t/a)*np.minimum(1,np.maximum(0,d-t)/b)
 for e in SFX:
  k,t,a=e[:3];t0=A(k,t);t1=A(k,e[3]) if len(e)>3 else t0;L=max(.2,t1-t0)
  if a=='whoosh':put(fx,whoosh(),max(0,t0-.22),.16)

@@ -1,9 +1,9 @@
 from st import *;from skript import *;import json,difflib,re,subprocess
 src=open('beste.py').read().split('for i,(w,t,m,x)')[0].replace('from folge1 import *','import soundfile as sf,numpy as np');exec(src);from skript import S as ZEILEN
-R={'Z':(5,1.06,1.06,'highpass=f=75,equalizer=f=3800:t=q:w=1.2:g=2.5'),'M':(1,1.05,1.05,'highpass=f=130,equalizer=f=4500:t=q:w=1.2:g=2'),'B':(6,1.0,1.02,'highpass=f=55,bass=g=4:f=130,aecho=0.8:0.55:38:0.12')}
+R={'N':(3,1.0,1.14,'highpass=f=150,equalizer=f=4500:t=q:w=1.2:g=2'),'Z':(5,1.06,1.06,'highpass=f=75,equalizer=f=3800:t=q:w=1.2:g=2.5'),'M':(1,1.05,1.05,'highpass=f=130,equalizer=f=4500:t=q:w=1.2:g=2'),'B':(6,1.0,1.02,'highpass=f=55,bass=g=4:f=130,aecho=0.8:0.55:38:0.12')}
 def n(x):
  x=x.lower()
- for a,b in [('neuntausendneunhundertneunundneunzig','9999'),('siebenundfünfzig','57'),('minus eins','-1'),('tausend','1000'),('ß','ss'),('zero','sero'),('zerro','sero'),('drei','3'),('sechsundfünfzig','56'),('strasse','strase'),('straße','strase')]:x=x.replace(a,b)
+ for a,b in [('neuntausendneunhundertneunundneunzig','9999'),('siebenundfünfzig','57'),('minus eins','-1'),('tausend','1000'),('ß','ss'),('zwölf1000achthundertsechsundvierzig','12846'),('zero','sero'),('zerro','sero'),('drei','3'),('sechsundfünfzig','56'),('strasse','strase'),('straße','strase')]:x=x.replace(a,b)
  return re.sub(r'[^a-zäöü0-9]','',x)
 def trim(x,sr):
  w=int(.01*sr);e=np.convolve(np.abs(x),np.ones(w)/w,'same');k=np.where(e>.008*np.abs(x).max())[0];return x[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)]

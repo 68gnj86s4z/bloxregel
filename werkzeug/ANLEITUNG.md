@@ -12,7 +12,7 @@ Ordner `folgen/<nr>-<name>/` mit `skript.py`, `szenen.js`, `angaben.json`. Vorla
 - Zahlen im Sprechtext ausschreiben. Zitate im Untertitel mit „ “, im Sprechtext ohne.
 - `ALT_ENDE` = Animationszeit am Szenenende, `AUSKLANG` = Pause nach der letzten Zeile in Sekunden.
 - `MUSIK` je Szene: normal, still, spannend, hell. `SFX`: whoosh, boom, glocken, schritte, zaehlen, klopfen, tuer, donner, regen, wind, jubel.
-- Sprecher: Z (junger Erzähler), M (junge Frau), B (tiefer Bösewicht). Weitere Stimmen in `stimmen.py` unter `R` (Supertonic 0–4 weiblich, 5–9 männlich).
+- Sprecher: Z (junger Erzähler), M (junge Frau), B (tiefer Bösewicht), N (Kind, hell). Weitere Stimmen in `stimmen.py` unter `R` (Supertonic 0–4 weiblich, 5–9 männlich).
 - Gesamtlänge über 60 Sekunden (`zeit.py` gibt sie als letzten Wert aus), etwa 23–27 kurze Zeilen.
 
 ## szenen.js
