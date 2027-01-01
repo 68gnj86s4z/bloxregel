@@ -6,7 +6,7 @@
   ["sink","PANIC","WE'RE SINKING!","We're sinking!",0.25,"w"],
   ["why","PANIC","WHY ARE YOU|DRILLING A HOLE?!","Why are you drilling a hole?!",0.15,"w"],
   ["trust","LOGIC","TRUST ME.","Trust me.",0.35,"c"],
-  ["uhoh","LAZY","UH OH.","Uh oh...",0.95,"w"],
+  ["uhoh","LAZY","UH OH. OH NO.","Uh-oh. Oh no.",0.95,"w"],
   ["gold","GREED","STOP! MY GOLD|IS GETTING WET!","Stop! My gold... is getting wet!",0.35,"c"],
   ["heavy","PANIC","THROW IT OUT!|IT'S TOO HEAVY!","Throw it out! It's too heavy!",0.2,"c"],
   ["you","GREED","I'D RATHER|THROW YOU OUT.","I'd rather... throw you out.",0.25,"c"],
@@ -36,10 +36,10 @@
   ["moving","LAZY","THEN WHY ARE|WE MOVING?","Then why are we moving?",1.1,"r"],
   ["brick","LOGIC","WHO TOOK THE BRICK|FROM THE WHEEL?","Who took the brick, from under the wheel?",0.4,"c"],
   ["exp","GREED","IT LOOKED|EXPENSIVE.","It looked expensive.",0.5,"c"],
-  ["aah","PANIC","AAAAAH!","Aaah! Aaaaah!",0.25,"r"],
+  ["aah","PANIC","NOOOOO!","No! No! No!",0.25,"r"],
   ["cta","LOGIC","WHICH ONE ARE YOU?|COMMENT + FOLLOW!","Which one are you? Comment, and follow for the next fight!",0.3,"r"]
  ],
- "nachlauf": 0.9,
+ "nachlauf": 1.6,
  "stempel": [["drive+1.15", 2.2, "WINNER: LOGIC", "#3fbf63"], ["aah+0.1", 1.3, "WINNER: NOBODY", "#ff4f5e"]],
  "sfx": [
   ["rain","0","down+0.6",0.5], ["drill","0","trust-0.1",1], ["drill","trust.end+0.1","uhoh-0.55",1], ["crack","uhoh-0.55"], ["splash","uhoh-0.45"],
