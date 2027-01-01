@@ -1,0 +1,7 @@
+# TraitFight: Status (vor jedem Lauf lesen, von Claude gepflegt)
+- Kanal TraitFight, Handle traitfight, Englisch, nur YouTube und Instagram. Tymon wünscht ab 2.1.2027 täglich 3 Posts um 12:00, 16:00 und 19:00 (Zürich), selbständig.
+- Dieser Ordner ist getrennt von ZeroRulo. Nie Dateien ausserhalb von traitfight/ ändern, nie den Branch `videos` anfassen. Videos liegen im Branch `videos-traitfight`.
+- Instagram: GEPRÜFT verbunden. Composio-Konto `instagram_khaja-unhave` (Alias traitfight), Benutzername traitfight, ig_user_id 40836382102675806. Ablauf: INSTAGRAM_POST_IG_USER_MEDIA mit media_type REELS, video_url und cover_url von raw.githubusercontent.com (Branch videos-traitfight), caption, share_to_feed true, is_ai_generated true; danach INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH mit max_wait_seconds 300.
+- YouTube: NOCH NICHT FREIGEGEBEN. Composio-Konto `youtube_busk-swath` (Alias traitfight) ist verbunden, aber (a) noch nicht geprüft, ob es wirklich der Kanal TraitFight ist, und (b) ist der automatische Upload bei ZeroRulo blockiert; der neue Weg wird dort am 2.1. um 09:06 getestet (siehe ../STATUS.md). Erst wenn dort GEPRÜFT steht und der Kanal hier bestätigt ist, hochladen. Bis dahin lädt Tymon selbst über YouTube Studio hoch und bekommt dafür Video, Titel und Beschreibung.
+- Angabe «speziell für Kinder»: für TraitFight noch NICHT beantwortet (Tymon fragen). KI-Stimmen.
+- Nur Gratis-Werkzeuge. Nie etwas vom Composio-Guthaben ausgeben (keine scrapecreators-, tik_hub- oder getanyapi-Werkzeuge).
