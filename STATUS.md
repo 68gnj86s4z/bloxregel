@@ -1,6 +1,6 @@
 # Status (von Claude gepflegt, vor jedem Lauf lesen)
 - Kanalname: ZeroRule, Handle: zerorulestory
-- YouTube über Composio verbunden; Upload: UNGEPRÜFT (Tageslimit der gemeinsamen App war am 31.12. voll; Neustart etwa 09:00 Zürich)
+- YouTube: Upload BLOCKIERT (Stand 1.1.2027, 09:12). Kanal UC-LJ6SdDQEK702p03vS_l9Q (@zerorulostory) ist verbunden, Composio nimmt Dateien an, aber alle 3 Uploads (Test, Teil 2, Teil 3) meldeten nach kurzer Zeit «failed» bzw. erschienen als «Deleted video». Ursache unbekannt, Dateien sind in Ordnung. NICHT automatisch wiederholen (Risiko für den neuen Kanal). Bis auf Weiteres lädt Tymon selbst über YouTube Studio hoch und plant dort die Zeiten; ihm morgens Videos, Titel, Beschreibung und Tags schicken.
 - TikTok: vorerst NICHT gewünscht (nur YouTube und Instagram)
 - Instagram: GEPRÜFT verbunden, Konto zerorulestory (ig_user_id 30421369900793611, Creator). Ablauf: INSTAGRAM_POST_IG_USER_MEDIA mit media_type REELS, video_url und cover_url von raw.githubusercontent.com (Branch videos), caption, share_to_feed true, is_ai_generated true (Sprecherstimme ist KI); danach INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH mit max_wait_seconds 300
 - Angabe «speziell für Kinder»: BEANTWORTET am 31.12.2026: NEIN (allgemeines Publikum, nicht nur Kinder)

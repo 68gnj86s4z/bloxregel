@@ -17,7 +17,7 @@
   "video": "teil-2.mp4",
   "cover": "teil-2.jpg",
   "instagram": "offen",
-  "youtube": "offen"
+  "youtube": "manuell durch Tymon (API-Upload blockiert, siehe STATUS.md)"
  },
  {
   "datum": "2027-01-01",
@@ -27,6 +27,6 @@
   "video": "teil-3.mp4",
   "cover": "teil-3.jpg",
   "instagram": "offen",
-  "youtube": "offen"
+  "youtube": "manuell durch Tymon (API-Upload blockiert, siehe STATUS.md)"
  }
 ]
