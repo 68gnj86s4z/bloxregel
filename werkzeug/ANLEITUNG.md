@@ -20,7 +20,7 @@ Ordner `folgen/<nr>-<name>/` mit `skript.py`, `szenen.js`, `angaben.json`. Vorla
 - `hero({x,y,z,r,s,f,shirt,pants,hair,skin,long,hat,sash,n,ns,L,R,sit,hold})`, `live(figur,t,{walk,f,talk,laugh,jump,arms,nod,turn,y})`. Gesichter: smile, sad, shock, laugh, smug, flat.
 - Kulissen: `world, ground, city, house, tree, ward, sign, box, plight, lantern`. `n` ist das Schild über dem Kopf, geht auch mit Wörtern oder Symbolen.
 - Hochformat ist schmal: bei Winkel 45 ist die Breite etwa 0,46 × Abstand. Figuren sind 4 breit und 5,3 hoch, das Schild sitzt bei 6,2. Untertitel liegen bei 72 % der Höhe, Gesichter darüber halten.
-- `cta` nur in der letzten Szene jedes Teils: zeigt «ZeroRule», Liken, Kommentar, Folgen.
+- `cta` nur in der letzten Szene jedes Teils: zeigt «ZeroRulo», Liken, Kommentar, Folgen.
 - `THUMB={oben,unten,bau(big)}`; Text unten «Teil 1», «Teil 2», «Teil 3».
 
 ## Qualitätsprüfung (Pflicht)

@@ -1,4 +1,4 @@
-# Postingplan ZeroRule
+# Postingplan ZeroRulo
 
 **Prinzip:** 1 Tag = 1 abgeschlossene Story in 3 Teilen. Am nächsten Tag eine neue Welt mit neuer Regel.
 
