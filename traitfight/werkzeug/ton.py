@@ -61,5 +61,5 @@ def sfx(n,t,*a):
         add(F,o(),t,.5)
 for s in Z['sfx']:sfx(*s)
 for l in Z['zeilen']:
-    v,r=sf.read(B+'/'+l['wav']);add(V,resample_poly(v,2,1),l['a'],.95);duck[int(l['a']*sr):int((l['a']+l['d'])*sr)]=.42
+    v,r=sf.read(l['wav']);add(V,v if r==sr else resample_poly(v,sr,r),l['a'],.95);duck[int(l['a']*sr):int((l['a']+l['d'])*sr)]=.42
 duck=np.convolve(duck,np.ones(3600)/3600,'same');o=np.tanh(((M*.9+F)*duck+V)*1.12);o*=.89/abs(o).max();o[-9600:]*=np.linspace(1,0,9600);sf.write(B+'/ton.wav',o,sr);print('Ton ok, rms %.1f dB'%(20*np.log10(np.sqrt((o**2).mean()))))
