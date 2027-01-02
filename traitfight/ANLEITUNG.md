@@ -28,7 +28,7 @@ Englischer Kanal, 2D-Comic. Vier Eigenschaften in einer schlimmen, absurden Allt
 `zeilen`: [id, figur, Text in der Blase (| = neue Zeile, max. 2), gesprochener Text, Pause davor in s, Kamera]. Kamera: w = alle, c = nah auf Sprecher, r = fern (Enthüllung).
 `musik`: [Stimmung, Start]; Stimmungen: tension, mystery, happy, chase. `stempel`: [Zeit, Dauer, Text, Farbe].
 `sfx`: [name, Zeit] oder [name, Start, Ende, Stärke]. Zeit: «id», «id+0.2», «id.end-0.1», Sekunden oder ENDE.
-Kurz: crack boom thunder splash whoosh pop ding coins sparkle boing fail hit stamp slam knock. Mit Dauer: drill rain wind drain roll creak alarm engine tick.
+Kurz: crack boom thunder splash whoosh pop ding coins sparkle boing fail hit stamp slam knock. beep shutter. Mit Dauer: growl zip printer drill rain wind drain roll creak alarm engine tick.
 
 ## szene.js
 Setzt `window.EP = { weit, fern, nah, stempelY, ort(n,t), ruckeln(t), himmel(t), welt(t), vorne?(t), kamera?(t,c) }`. Leinwand 1080×1920, Ursprung oben links.

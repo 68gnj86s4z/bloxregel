@@ -40,6 +40,9 @@ def sfx(n,t,*a):
     elif n=='creak':add(F,np.sin(2*np.pi*(260+90*np.sin(2*np.pi*3*x))*x)*np.sin(np.pi*x/L)*(np.sin(2*np.pi*31*x)>0),t,.12*g)
     elif n=='alarm':add(F,np.sign(np.sin(2*np.pi*np.where((x*4).astype(int)%2,880,660)*x))*rand,t,.05*g)
     elif n=='engine':add(F,np.tanh(3*np.sin(2*np.pi*(55+25*x/L)*x)+np.sin(2*np.pi*(83+30*x/L)*x))*rand,t,.14*g)
+    elif n=='growl':add(F,(np.tanh(3*np.sin(2*np.pi*np.cumsum(58+14*np.sin(2*np.pi*1.3*x)+8*np.sin(2*np.pi*23*x))/sr))*.8+flt(ns(x),80,900)*1.2)*(.65+.35*np.sin(2*np.pi*23*x))*np.sin(np.pi*x/L)**.7,t,.3*g)
+    elif n=='zip':add(F,flt(ns(x),1800,7000)*(.5+.5*np.sign(np.sin(2*np.pi*(40+70*x/L)*x)))*rand*(.5+.5*x/L),t,.45*g)
+    elif n=='printer':add(F,(flt(ns(x),700,3200)*(np.sin(2*np.pi*7*x)>-.2)*.5+.35*np.sin(2*np.pi*(310+40*np.sign(np.sin(2*np.pi*3.5*x)))*x))*rand,t,.09*g)
     elif n=='tick':[add(F,flt(ns(ax(.04)),2500,7000)*np.exp(-ax(.04)*160),t+i*.5,.6*g) for i in range(int(L/.5))]
     elif n=='knock':[add(F,(np.sin(2*np.pi*(95*ax(.2)+5*(1-np.exp(-ax(.2)*60))))*np.exp(-ax(.2)*26)+flt(ns(ax(.2)),250,1500)*np.exp(-ax(.2)*55)*1.2),t+i*.17,.7) for i in range(3)]
     else:
@@ -48,6 +51,8 @@ def sfx(n,t,*a):
         'thunder':lambda:flt(ns(x),50,700)*np.exp(-x*3)*2.2+flt(ns(x),900,6000)*np.exp(-x*25),
         'splash':lambda:flt(ns(x),500,5500)*np.exp(-x*7)*np.clip(x*60,0,1)*1.1,
         'whoosh':lambda:flt(ns(x),500,4800)*np.where(x<.34,np.sin(np.pi*x/.34)**2,0)*.55,
+        'beep':lambda:np.sin(2*np.pi*988*x)*np.clip(x*200,0,1)*np.clip((.13-x)*60,0,1)*.45,
+        'shutter':lambda:flt(ns(x),900,8000)*(np.exp(-x*70)+np.where(x>.09,np.exp(-np.maximum(0,x-.09)*60),0))*1.1+np.sin(2*np.pi*(2400+1500*x)*x)*np.exp(-x*5)*.07,
         'pop':lambda:np.sin(2*np.pi*(420*x+900*x*x*4))*np.exp(-x*38)*.8,
         'ding':lambda:(np.sin(2*np.pi*1568*x)+.5*np.sin(2*np.pi*3136*x))*np.exp(-x*6)*.35,
         'coins':lambda:sum(np.roll(np.sin(2*np.pi*f*x)*np.exp(-x*22),int(k*.055*sr))*(x>k*.055) for k,f in enumerate((2637,3136,2794,3520,3136)))*.25,
