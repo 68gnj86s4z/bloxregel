@@ -1,0 +1,334 @@
+{
+ "titel": [
+  "MY BED LEAVES AT NIGHT",
+  "READ FAST. FIND OUT WHERE."
+ ],
+ "pille": "",
+ "nachlauf": 1.5,
+ "musik": [],
+ "sfx": [],
+ "zeilen": [
+  [
+   "h0",
+   "ERZ",
+   "My bed leaves the house every night.",
+   "My bed leaves the house every night.",
+   0.12,
+   ""
+  ],
+  [
+   "h1",
+   "ERZ",
+   "Almost nobody can read this fast.",
+   "Almost nobody can read this fast.",
+   0.16,
+   ""
+  ],
+  [
+   "q0",
+   "ERZ",
+   "At what time?",
+   "At what time?",
+   3.182,
+   ""
+  ],
+  [
+   "a0",
+   "ERZ",
+   "Two at night!",
+   "At two! In the middle of the night.",
+   3.65,
+   ""
+  ],
+  [
+   "q1",
+   "ERZ",
+   "How many wheels?",
+   "How many wheels?",
+   2.938,
+   ""
+  ],
+  [
+   "a1",
+   "ERZ",
+   "Four. So no ghost!",
+   "Four! So it was not a ghost.",
+   3.65,
+   ""
+  ],
+  [
+   "q2",
+   "ERZ",
+   "How many beds were waiting?",
+   "How many beds were waiting?",
+   2.645,
+   ""
+  ],
+  [
+   "a2",
+   "ERZ",
+   "Twelve beds?!",
+   "Twelve! Twelve beds in a park.",
+   3.65,
+   ""
+  ],
+  [
+   "q3",
+   "ERZ",
+   "What did they stand around?",
+   "What did they stand around?",
+   2.602,
+   ""
+  ],
+  [
+   "a3",
+   "ERZ",
+   "Empty sky. No aliens!",
+   "A lamp! And no aliens in the sky.",
+   3.65,
+   ""
+  ],
+  [
+   "q4",
+   "ERZ",
+   "What color was the cot?",
+   "What color was the cot?",
+   2.384,
+   ""
+  ],
+  [
+   "a4",
+   "ERZ",
+   "Pink! And so tiny.",
+   "Pink! A tiny baby bed.",
+   3.65,
+   ""
+  ],
+  [
+   "q5",
+   "ERZ",
+   "What did they bring?",
+   "What did they bring?",
+   2.203,
+   ""
+  ],
+  [
+   "a5",
+   "ERZ",
+   "A birthday party!",
+   "Cake! It was a birthday party!",
+   3.65,
+   ""
+  ],
+  [
+   "o0",
+   "ERZ",
+   "Did you get all six?",
+   "Did you get all six? Be honest.",
+   0.75,
+   ""
+  ],
+  [
+   "o1",
+   "ERZ",
+   "Follow for a new mystery tomorrow!",
+   "Follow, for a new mystery tomorrow.",
+   0.2,
+   ""
+  ]
+ ],
+ "lesen": [
+  {
+   "w": [
+    "Every",
+    "night",
+    "at",
+    "two",
+    "my",
+    "bed",
+    "rolls",
+    "out",
+    "of",
+    "the",
+    "front",
+    "door."
+   ],
+   "g": [
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.2325
+   ],
+   "dur": 1.882
+  },
+  {
+   "w": [
+    "It",
+    "was",
+    "no",
+    "ghost,",
+    "because",
+    "I",
+    "saw",
+    "its",
+    "four",
+    "little",
+    "wooden",
+    "wheels."
+   ],
+   "g": [
+    0.125,
+    0.125,
+    0.125,
+    0.1938,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.1938
+   ],
+   "dur": 1.637
+  },
+  {
+   "w": [
+    "I",
+    "followed",
+    "it",
+    "to",
+    "the",
+    "park",
+    "where",
+    "twelve",
+    "other",
+    "beds",
+    "were",
+    "waiting."
+   ],
+   "g": [
+    0.1071,
+    0.1071,
+    0.1071,
+    0.1071,
+    0.1071,
+    0.1071,
+    0.1071,
+    0.1071,
+    0.1071,
+    0.1071,
+    0.1071,
+    0.1661
+   ],
+   "dur": 1.345
+  },
+  {
+   "w": [
+    "They",
+    "stood",
+    "around",
+    "a",
+    "lamp",
+    "and",
+    "looked",
+    "up,",
+    "but",
+    "the",
+    "sky",
+    "was",
+    "empty."
+   ],
+   "g": [
+    0.0923,
+    0.0923,
+    0.0923,
+    0.0923,
+    0.0923,
+    0.0923,
+    0.0923,
+    0.1431,
+    0.0923,
+    0.0923,
+    0.0923,
+    0.0923,
+    0.1431
+   ],
+   "dur": 1.302
+  },
+  {
+   "w": [
+    "Then",
+    "a",
+    "tiny",
+    "pink",
+    "cot",
+    "rolled",
+    "in",
+    "and",
+    "all",
+    "the",
+    "beds",
+    "started",
+    "shaking."
+   ],
+   "g": [
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.124
+   ],
+   "dur": 1.084
+  },
+  {
+   "w": [
+    "The",
+    "little",
+    "cot",
+    "was",
+    "one",
+    "year",
+    "old",
+    "and",
+    "they",
+    "had",
+    "brought",
+    "it",
+    "cake."
+   ],
+   "g": [
+    0.0667,
+    0.0667,
+    0.0667,
+    0.0667,
+    0.0667,
+    0.0667,
+    0.0667,
+    0.0667,
+    0.0667,
+    0.0667,
+    0.0667,
+    0.0667,
+    0.1033
+   ],
+   "dur": 0.903
+  }
+ ]
+}

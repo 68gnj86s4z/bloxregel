@@ -1,0 +1,328 @@
+{
+ "titel": [
+  "WHY IS HE ON THE ROOF?",
+  "READ FAST. FIND OUT WHY."
+ ],
+ "pille": "",
+ "nachlauf": 1.5,
+ "musik": [],
+ "sfx": [],
+ "zeilen": [
+  [
+   "h0",
+   "ERZ",
+   "My teacher is sitting on the roof.",
+   "My teacher is sitting on the roof.",
+   0.12,
+   ""
+  ],
+  [
+   "h1",
+   "ERZ",
+   "Only fast readers find out why.",
+   "Only fast readers find out why.",
+   0.16,
+   ""
+  ],
+  [
+   "q0",
+   "ERZ",
+   "What did he take with him?",
+   "What did he take with him?",
+   4.323,
+   ""
+  ],
+  [
+   "a0",
+   "ERZ",
+   "A sandwich? On a roof?",
+   "His sandwich? On a roof?",
+   3.15,
+   ""
+  ],
+  [
+   "q1",
+   "ERZ",
+   "What color was the bus?",
+   "What color was the bus?",
+   3.835,
+   ""
+  ],
+  [
+   "a1",
+   "ERZ",
+   "Yellow. And no fire!",
+   "Yellow! And no smoke, so no fire.",
+   3.15,
+   ""
+  ],
+  [
+   "q2",
+   "ERZ",
+   "What was moving?",
+   "What was moving?",
+   3.392,
+   ""
+  ],
+  [
+   "a2",
+   "ERZ",
+   "The floor?!",
+   "The floor was moving? Oh no!",
+   3.15,
+   ""
+  ],
+  [
+   "q3",
+   "ERZ",
+   "How many frogs?",
+   "How many frogs?",
+   3.137,
+   ""
+  ],
+  [
+   "a3",
+   "ERZ",
+   "Forty frogs!",
+   "Forty! That is a lot of frogs.",
+   3.15,
+   ""
+  ],
+  [
+   "q4",
+   "ERZ",
+   "What did they not take?",
+   "What did they not take?",
+   3.009,
+   ""
+  ],
+  [
+   "a4",
+   "ERZ",
+   "He could just go home...",
+   "His keys! So he could just go home.",
+   3.15,
+   ""
+  ],
+  [
+   "q5",
+   "ERZ",
+   "What did he forget?",
+   "What did he forget?",
+   2.812,
+   ""
+  ],
+  [
+   "a5",
+   "ERZ",
+   "He forgot the test!",
+   "The test! He did it himself!",
+   3.15,
+   ""
+  ],
+  [
+   "o0",
+   "ERZ",
+   "How many did you get?",
+   "So, how many did you get?",
+   0.75,
+   ""
+  ],
+  [
+   "o1",
+   "ERZ",
+   "Follow for level three!",
+   "Follow, for level three. Nobody gets six.",
+   0.2,
+   ""
+  ]
+ ],
+ "lesen": [
+  {
+   "w": [
+    "At",
+    "eight",
+    "o'clock",
+    "Mr.",
+    "Stone",
+    "climbed",
+    "on",
+    "the",
+    "roof",
+    "with",
+    "his",
+    "sandwich."
+   ],
+   "g": [
+    0.2308,
+    0.2308,
+    0.2308,
+    0.3577,
+    0.2308,
+    0.2308,
+    0.2308,
+    0.2308,
+    0.2308,
+    0.2308,
+    0.2308,
+    0.3577
+   ],
+   "dur": 3.023
+  },
+  {
+   "w": [
+    "There",
+    "was",
+    "no",
+    "smoke,",
+    "but",
+    "he",
+    "waved",
+    "at",
+    "the",
+    "yellow",
+    "school",
+    "bus."
+   ],
+   "g": [
+    0.1935,
+    0.1935,
+    0.1935,
+    0.3,
+    0.1935,
+    0.1935,
+    0.1935,
+    0.1935,
+    0.1935,
+    0.1935,
+    0.1935,
+    0.3
+   ],
+   "dur": 2.535
+  },
+  {
+   "w": [
+    "Inside",
+    "the",
+    "classroom",
+    "the",
+    "door",
+    "was",
+    "open",
+    "and",
+    "the",
+    "floor",
+    "was",
+    "moving."
+   ],
+   "g": [
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.2583
+   ],
+   "dur": 2.092
+  },
+  {
+   "w": [
+    "Someone",
+    "had",
+    "opened",
+    "a",
+    "box",
+    "and",
+    "forty",
+    "green",
+    "frogs",
+    "had",
+    "jumped",
+    "out."
+   ],
+   "g": [
+    0.1463,
+    0.1463,
+    0.1463,
+    0.1463,
+    0.1463,
+    0.1463,
+    0.1463,
+    0.1463,
+    0.1463,
+    0.1463,
+    0.1463,
+    0.2268
+   ],
+   "dur": 1.837
+  },
+  {
+   "w": [
+    "The",
+    "frogs",
+    "took",
+    "his",
+    "chair",
+    "and",
+    "his",
+    "coffee,",
+    "but",
+    "not",
+    "his",
+    "keys."
+   ],
+   "g": [
+    0.1304,
+    0.1304,
+    0.1304,
+    0.1304,
+    0.1304,
+    0.1304,
+    0.1304,
+    0.2022,
+    0.1304,
+    0.1304,
+    0.1304,
+    0.2022
+   ],
+   "dur": 1.709
+  },
+  {
+   "w": [
+    "He",
+    "opened",
+    "the",
+    "box",
+    "himself,",
+    "because",
+    "he",
+    "forgot",
+    "to",
+    "write",
+    "the",
+    "test."
+   ],
+   "g": [
+    0.1154,
+    0.1154,
+    0.1154,
+    0.1154,
+    0.1788,
+    0.1154,
+    0.1154,
+    0.1154,
+    0.1154,
+    0.1154,
+    0.1154,
+    0.1788
+   ],
+   "dur": 1.512
+  }
+ ]
+}

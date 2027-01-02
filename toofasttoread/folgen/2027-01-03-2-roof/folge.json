@@ -1,0 +1,160 @@
+{
+ "stufe": "LEVEL 2: HARD",
+ "farbe": "#ff8a1f",
+ "ton": 2,
+ "titel": [
+  "WHY IS HE ON THE ROOF?",
+  "READ FAST. FIND OUT WHY."
+ ],
+ "wpm": [
+  260,
+  310,
+  360,
+  410,
+  460,
+  520
+ ],
+ "hakenbild": {
+  "beine": 0,
+  "teile": [
+   [
+    "🏫",
+    0,
+    160,
+    560,
+    0
+   ],
+   [
+    "🧑‍🏫",
+    0,
+    -200,
+    300,
+    0
+   ],
+   [
+    "🥪",
+    150,
+    -140,
+    130,
+    0.2
+   ]
+  ],
+  "augen": null
+ },
+ "hook": [
+  [
+   "My teacher is sitting on the roof.",
+   "My teacher is sitting on the roof."
+  ],
+  [
+   "Only fast readers find out why.",
+   "Only fast readers find out why."
+  ]
+ ],
+ "verdacht": [
+  [
+   "🔥",
+   "A FIRE"
+  ],
+  [
+   "🐸",
+   "FROGS"
+  ],
+  [
+   "🤫",
+   "A SECRET"
+  ]
+ ],
+ "sieger": 2,
+ "runden": [
+  {
+   "satz": "At eight o'clock Mr. Stone climbed on the roof with his sandwich.",
+   "frage": "What did he take with him?",
+   "antwort": "HIS SANDWICH",
+   "key": "sandwich",
+   "bild": "🥪",
+   "blase": "A sandwich? On a roof?",
+   "laut": "His sandwich? On a roof?",
+   "raus": null
+  },
+  {
+   "satz": "There was no smoke, but he waved at the yellow school bus.",
+   "frage": "What color was the bus?",
+   "antwort": "YELLOW",
+   "key": "yellow",
+   "bild": "🚌",
+   "blase": "Yellow. And no fire!",
+   "laut": "Yellow! And no smoke, so no fire.",
+   "raus": 0
+  },
+  {
+   "satz": "Inside the classroom the door was open and the floor was moving.",
+   "frage": "What was moving?",
+   "antwort": "THE FLOOR",
+   "key": "floor",
+   "bild": "😱",
+   "blase": "The floor?!",
+   "laut": "The floor was moving? Oh no!",
+   "raus": null
+  },
+  {
+   "satz": "Someone had opened a box and forty green frogs had jumped out.",
+   "frage": "How many frogs?",
+   "antwort": "FORTY",
+   "key": "forty",
+   "bild": "🐸",
+   "blase": "Forty frogs!",
+   "laut": "Forty! That is a lot of frogs.",
+   "raus": null
+  },
+  {
+   "satz": "The frogs took his chair and his coffee, but not his keys.",
+   "frage": "What did they not take?",
+   "antwort": "HIS KEYS",
+   "key": "keys",
+   "bild": "🔑",
+   "blase": "He could just go home...",
+   "laut": "His keys! So he could just go home.",
+   "raus": 1
+  },
+  {
+   "satz": "He opened the box himself, because he forgot to write the test.",
+   "frage": "What did he forget?",
+   "antwort": "THE TEST",
+   "key": "test",
+   "bild": "📝",
+   "blase": "He forgot the test!",
+   "laut": "The test! He did it himself!",
+   "raus": null
+  }
+ ],
+ "schluss": [
+  [
+   "How many did you get?",
+   "So, how many did you get?"
+  ],
+  [
+   "Follow for level three!",
+   "Follow, for level three. Nobody gets six."
+  ]
+ ],
+ "punkte": [
+  [
+   "🐌",
+   "0 - 2",
+   "SNAIL EYES"
+  ],
+  [
+   "🙂",
+   "3 - 4",
+   "NORMAL HUMAN"
+  ],
+  [
+   "⚡",
+   "5 - 6",
+   "TOO FAST!"
+  ]
+ ],
+ "denkzeit": 3.15,
+ "folgen": "FOLLOW FOR LEVEL 3"
+}

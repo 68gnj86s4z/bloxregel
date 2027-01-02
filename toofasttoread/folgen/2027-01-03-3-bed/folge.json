@@ -1,0 +1,155 @@
+{
+ "stufe": "LEVEL 3: IMPOSSIBLE",
+ "farbe": "#c43bff",
+ "ton": -3,
+ "titel": [
+  "MY BED LEAVES AT NIGHT",
+  "READ FAST. FIND OUT WHERE."
+ ],
+ "wpm": [
+  400,
+  480,
+  560,
+  650,
+  750,
+  900
+ ],
+ "hakenbild": {
+  "beine": 1,
+  "teile": [
+   [
+    "🛏️",
+    0,
+    -60,
+    600,
+    0
+   ]
+  ],
+  "augen": [
+   [
+    0,
+    35
+   ],
+   [
+    120,
+    35
+   ]
+  ]
+ },
+ "hook": [
+  [
+   "My bed leaves the house every night.",
+   "My bed leaves the house every night."
+  ],
+  [
+   "Almost nobody can read this fast.",
+   "Almost nobody can read this fast."
+  ]
+ ],
+ "verdacht": [
+  [
+   "👻",
+   "A GHOST"
+  ],
+  [
+   "👽",
+   "ALIENS"
+  ],
+  [
+   "🎉",
+   "A PARTY"
+  ]
+ ],
+ "sieger": 2,
+ "runden": [
+  {
+   "satz": "Every night at two my bed rolls out of the front door.",
+   "frage": "At what time?",
+   "antwort": "AT TWO",
+   "key": "two",
+   "bild": "🕑",
+   "blase": "Two at night!",
+   "laut": "At two! In the middle of the night.",
+   "raus": null
+  },
+  {
+   "satz": "It was no ghost, because I saw its four little wooden wheels.",
+   "frage": "How many wheels?",
+   "antwort": "FOUR",
+   "key": "four",
+   "bild": "🛞",
+   "blase": "Four. So no ghost!",
+   "laut": "Four! So it was not a ghost.",
+   "raus": 0
+  },
+  {
+   "satz": "I followed it to the park where twelve other beds were waiting.",
+   "frage": "How many beds were waiting?",
+   "antwort": "TWELVE",
+   "key": "twelve",
+   "bild": "🛏️",
+   "blase": "Twelve beds?!",
+   "laut": "Twelve! Twelve beds in a park.",
+   "raus": null
+  },
+  {
+   "satz": "They stood around a lamp and looked up, but the sky was empty.",
+   "frage": "What did they stand around?",
+   "antwort": "A LAMP",
+   "key": "lamp",
+   "bild": "💡",
+   "blase": "Empty sky. No aliens!",
+   "laut": "A lamp! And no aliens in the sky.",
+   "raus": 1
+  },
+  {
+   "satz": "Then a tiny pink cot rolled in and all the beds started shaking.",
+   "frage": "What color was the cot?",
+   "antwort": "PINK",
+   "key": "pink",
+   "bild": "🩷",
+   "blase": "Pink! And so tiny.",
+   "laut": "Pink! A tiny baby bed.",
+   "raus": null
+  },
+  {
+   "satz": "The little cot was one year old and they had brought it cake.",
+   "frage": "What did they bring?",
+   "antwort": "CAKE",
+   "key": "cake",
+   "bild": "🎂",
+   "blase": "A birthday party!",
+   "laut": "Cake! It was a birthday party!",
+   "raus": null
+  }
+ ],
+ "schluss": [
+  [
+   "Did you get all six?",
+   "Did you get all six? Be honest."
+  ],
+  [
+   "Follow for a new mystery tomorrow!",
+   "Follow, for a new mystery tomorrow."
+  ]
+ ],
+ "punkte": [
+  [
+   "🐌",
+   "0 - 2",
+   "SNAIL EYES"
+  ],
+  [
+   "🙂",
+   "3 - 4",
+   "NORMAL HUMAN"
+  ],
+  [
+   "⚡",
+   "5 - 6",
+   "TOO FAST!"
+  ]
+ ],
+ "denkzeit": 3.65,
+ "folgen": "FOLLOW FOR MORE TESTS"
+}

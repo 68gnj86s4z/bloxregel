@@ -1,0 +1,322 @@
+{
+ "titel": [
+  "WHO ATE MY CAKE?",
+  "READ FAST. FIND THE THIEF."
+ ],
+ "pille": "",
+ "nachlauf": 1.5,
+ "musik": [],
+ "sfx": [],
+ "zeilen": [
+  [
+   "h0",
+   "ERZ",
+   "Someone ate my birthday cake!",
+   "Someone ate my birthday cake!",
+   0.12,
+   ""
+  ],
+  [
+   "h1",
+   "ERZ",
+   "Read fast and find the thief.",
+   "Read fast, and find the thief.",
+   0.16,
+   ""
+  ],
+  [
+   "q0",
+   "ERZ",
+   "How many were still burning?",
+   "How many were still burning?",
+   5.837,
+   ""
+  ],
+  [
+   "a0",
+   "ERZ",
+   "Three! Too easy?",
+   "Three! Too easy?",
+   2.4,
+   ""
+  ],
+  [
+   "q1",
+   "ERZ",
+   "What was on her head?",
+   "What was on her head?",
+   5.065,
+   ""
+  ],
+  [
+   "a1",
+   "ERZ",
+   "A sock. She was asleep!",
+   "A sock! So Grandma was asleep.",
+   2.4,
+   ""
+  ],
+  [
+   "q2",
+   "ERZ",
+   "Where was the dog?",
+   "Where was the dog?",
+   4.575,
+   ""
+  ],
+  [
+   "a2",
+   "ERZ",
+   "Outside. Not the dog!",
+   "Outside! So it was not the dog.",
+   2.4,
+   ""
+  ],
+  [
+   "q3",
+   "ERZ",
+   "Where did they start?",
+   "Where did they start?",
+   3.775,
+   ""
+  ],
+  [
+   "a3",
+   "ERZ",
+   "The bathroom? Weird...",
+   "The bathroom? That is weird.",
+   2.4,
+   ""
+  ],
+  [
+   "q4",
+   "ERZ",
+   "What was on his nose?",
+   "What was on his nose?",
+   3.466,
+   ""
+  ],
+  [
+   "a4",
+   "ERZ",
+   "Cream! Wait, what?",
+   "Cream! Wait, what?",
+   2.4,
+   ""
+  ],
+  [
+   "q5",
+   "ERZ",
+   "Who helped the fish?",
+   "Who helped the fish?",
+   3.483,
+   ""
+  ],
+  [
+   "a5",
+   "ERZ",
+   "My own brother!",
+   "My own brother! I knew it!",
+   2.4,
+   ""
+  ],
+  [
+   "o0",
+   "ERZ",
+   "How many did you get?",
+   "So, how many did you get?",
+   0.75,
+   ""
+  ],
+  [
+   "o1",
+   "ERZ",
+   "Follow for level two!",
+   "Follow, for level two. It is much faster!",
+   0.2,
+   ""
+  ]
+ ],
+ "lesen": [
+  {
+   "w": [
+    "My",
+    "cake",
+    "had",
+    "nine",
+    "candles,",
+    "but",
+    "only",
+    "three",
+    "were",
+    "still",
+    "burning."
+   ],
+   "g": [
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.5813,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.5813
+   ],
+   "dur": 4.537
+  },
+  {
+   "w": [
+    "Grandma",
+    "slept",
+    "on",
+    "the",
+    "sofa",
+    "with",
+    "a",
+    "blue",
+    "sock",
+    "on",
+    "her",
+    "head."
+   ],
+   "g": [
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.465
+   ],
+   "dur": 3.765
+  },
+  {
+   "w": [
+    "The",
+    "dog",
+    "wanted",
+    "the",
+    "cake,",
+    "but",
+    "he",
+    "was",
+    "locked",
+    "outside",
+    "all",
+    "day."
+   ],
+   "g": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.3875,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.3875
+   ],
+   "dur": 3.275
+  },
+  {
+   "w": [
+    "I",
+    "found",
+    "small",
+    "wet",
+    "footprints",
+    "from",
+    "the",
+    "bathroom",
+    "to",
+    "the",
+    "kitchen."
+   ],
+   "g": [
+    0.2143,
+    0.2143,
+    0.2143,
+    0.2143,
+    0.2143,
+    0.2143,
+    0.2143,
+    0.2143,
+    0.2143,
+    0.2143,
+    0.3321
+   ],
+   "dur": 2.475
+  },
+  {
+   "w": [
+    "My",
+    "goldfish",
+    "looked",
+    "very",
+    "fat",
+    "and",
+    "had",
+    "cream",
+    "on",
+    "his",
+    "nose."
+   ],
+   "g": [
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.2906
+   ],
+   "dur": 2.166
+  },
+  {
+   "w": [
+    "The",
+    "fish",
+    "ate",
+    "the",
+    "cake,",
+    "but",
+    "my",
+    "brother",
+    "carried",
+    "him",
+    "to",
+    "it."
+   ],
+   "g": [
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.2583,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.2583
+   ],
+   "dur": 2.183
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+# OneCutToDust: Anleitung
+Ein Lebensmittel pro Video, 1 bis 10,000 Schnitte, 21 s, ohne Stimme. Alles kommt aus `werkzeug/sorten.js`; eine Folge anlegen mit `python3 onecuttodust/werkzeug/plan.py <startdatum> sorte1 sorte2 …` (3 pro Tag, Texte entstehen selbst).
+Die ersten 21 Sorten laufen vom 3.1. bis 9.1.2027. Danach NEUE Sorten in sorten.js ergänzen (gleiche Form: Ellipsoid, GLSL für Schale und Inneres), vorher mit `bilder .02,3.3,8.2,14.9` ansehen. Ideen: Käselaib, Papaya, Mango, Pfirsich, Aubergine, Radieschen, Passionsfrucht, Litschi, Sushi-Rolle, Burger-Kugel, Geburtstagstorte, Lutscher, Wackelpudding, Schneeball, Nuss. Beliebte Sorten dürfen nach 3 Wochen mit anderem Dreh wiederkommen.

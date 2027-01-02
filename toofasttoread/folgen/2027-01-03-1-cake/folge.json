@@ -1,0 +1,154 @@
+{
+ "stufe": "LEVEL 1: EASY",
+ "farbe": "#1fb47a",
+ "ton": 0,
+ "titel": [
+  "WHO ATE MY CAKE?",
+  "READ FAST. FIND THE THIEF."
+ ],
+ "wpm": [
+  160,
+  200,
+  240,
+  280,
+  320,
+  360
+ ],
+ "hakenbild": {
+  "beine": 1,
+  "teile": [
+   [
+    "🎂",
+    0,
+    -60,
+    560,
+    0
+   ]
+  ],
+  "augen": [
+   [
+    -70,
+    -20
+   ],
+   [
+    70,
+    -20
+   ]
+  ]
+ },
+ "hook": [
+  [
+   "Someone ate my birthday cake!",
+   "Someone ate my birthday cake!"
+  ],
+  [
+   "Read fast and find the thief.",
+   "Read fast, and find the thief."
+  ]
+ ],
+ "verdacht": [
+  [
+   "👵",
+   "GRANDMA"
+  ],
+  [
+   "🐶",
+   "THE DOG"
+  ],
+  [
+   "🐟",
+   "THE FISH"
+  ]
+ ],
+ "sieger": 2,
+ "runden": [
+  {
+   "satz": "My cake had nine candles, but only three were still burning.",
+   "frage": "How many were still burning?",
+   "antwort": "THREE",
+   "key": "three",
+   "bild": "🕯️",
+   "blase": "Three! Too easy?",
+   "laut": "Three! Too easy?",
+   "raus": null
+  },
+  {
+   "satz": "Grandma slept on the sofa with a blue sock on her head.",
+   "frage": "What was on her head?",
+   "antwort": "A SOCK",
+   "key": "sock",
+   "bild": "🧦",
+   "blase": "A sock. She was asleep!",
+   "laut": "A sock! So Grandma was asleep.",
+   "raus": 0
+  },
+  {
+   "satz": "The dog wanted the cake, but he was locked outside all day.",
+   "frage": "Where was the dog?",
+   "antwort": "OUTSIDE",
+   "key": "outside",
+   "bild": "🌧️",
+   "blase": "Outside. Not the dog!",
+   "laut": "Outside! So it was not the dog.",
+   "raus": 1
+  },
+  {
+   "satz": "I found small wet footprints from the bathroom to the kitchen.",
+   "frage": "Where did they start?",
+   "antwort": "THE BATHROOM",
+   "key": "bathroom",
+   "bild": "🛁",
+   "blase": "The bathroom? Weird...",
+   "laut": "The bathroom? That is weird.",
+   "raus": null
+  },
+  {
+   "satz": "My goldfish looked very fat and had cream on his nose.",
+   "frage": "What was on his nose?",
+   "antwort": "CREAM",
+   "key": "cream",
+   "bild": "🍦",
+   "blase": "Cream! Wait, what?",
+   "laut": "Cream! Wait, what?",
+   "raus": null
+  },
+  {
+   "satz": "The fish ate the cake, but my brother carried him to it.",
+   "frage": "Who helped the fish?",
+   "antwort": "MY BROTHER",
+   "key": "brother",
+   "bild": "👦",
+   "blase": "My own brother!",
+   "laut": "My own brother! I knew it!",
+   "raus": null
+  }
+ ],
+ "schluss": [
+  [
+   "How many did you get?",
+   "So, how many did you get?"
+  ],
+  [
+   "Follow for level two!",
+   "Follow, for level two. It is much faster!"
+  ]
+ ],
+ "punkte": [
+  [
+   "🐌",
+   "0 - 2",
+   "SNAIL EYES"
+  ],
+  [
+   "🙂",
+   "3 - 4",
+   "NORMAL HUMAN"
+  ],
+  [
+   "⚡",
+   "5 - 6",
+   "TOO FAST!"
+  ]
+ ],
+ "folgen": "FOLLOW FOR LEVEL 2"
+}
