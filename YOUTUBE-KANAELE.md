@@ -7,6 +7,7 @@ Grund: gemeinsames Kontingent von Composio, frei ab 09:00 Zürich, am 2.1. schon
 | ZeroRulo | youtube_kmet-hazard | UC-LJ6SdDQEK702p03vS_l9Q | warteschlange.json | videos |
 | TraitFight | youtube_busk-swath | UCTWJqZwkM97k8T0OrL5yFdw | traitfight/warteschlange.json | videos-traitfight |
 | ChoiceGoneBad | youtube_reseda-broom (nur wenn in Composio aktiv) | am 3.1. mit YOUTUBE_LIST_CHANNELS mine=true holen: customUrl muss @choicegonebad sein, dann hier eintragen; sonst nichts hochladen | choicegonebad/warteschlange.json | videos-choicegonebad |
+| DoomPercent | youtube_droit-advise | UCE1uTyk8in6tCVhNkb8ddrA | doompercent/warteschlange.json (noch nicht angelegt, dann nichts tun) | videos-doompercent |
 
 ## Nachholen (danach Zeile löschen)
 - ZeroRulo, Story «Schlange» vom 2.1.: NICHT neu hochladen. Status von vx3GmqHL7dI, BSW86_oI0zU, 8s_-kPCMYRY prüfen und nur die, die noch privat sind, in dieser Reihenfolge veröffentlichen, vor der neuen Story.
