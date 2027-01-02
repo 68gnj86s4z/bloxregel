@@ -93,6 +93,21 @@
    ]
   },
   {
+   "text": "You close it.|It opens *again*.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🚪",
+     "zittert": 1
+    },
+    {
+     "art": "held",
+     "mood": "scream",
+     "arme": "kopf"
+    }
+   ]
+  },
+  {
    "text": "The *milk* knows your name.",
    "bilder": [
     {
@@ -260,6 +275,27 @@
    "odds": 70
   },
   {
+   "text": "Your brother|does a little *dance*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "ok",
+     "wer": "LEO",
+     "arme": "hoch",
+     "dinge": [
+      "🎵",
+      "🕺",
+      "🎵"
+     ],
+     "ort": {
+      "wand": "#2b2a4a",
+      "wand2": "#454372",
+      "boden": "#2a2238"
+     }
+    }
+   ]
+  },
+  {
    "text": "Too quiet.|Now the *ice cream* is melting.",
    "bilder": [
     {
@@ -327,6 +363,22 @@
      "art": "nah",
      "ding": "🙏",
      "sagt": "SORRY!"
+    }
+   ]
+  },
+  {
+   "text": "Not to *me*.|To the *fridge*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "ok",
+     "wer": "LEO",
+     "arme": "zeigt"
+    },
+    {
+     "art": "nah",
+     "ding": "🧊",
+     "sagt": "I AM WAITING."
     }
    ]
   },

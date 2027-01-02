@@ -1,0 +1,32 @@
+[
+ {
+  "datum": "2027-01-03",
+  "zeit": "12:00",
+  "nr": 1,
+  "ordner": "folgen/2027-01-03-1-dig",
+  "video": "2027-01-03-1.mp4",
+  "cover": "2027-01-03-1.jpg",
+  "instagram": "offen",
+  "youtube": "offen"
+ },
+ {
+  "datum": "2027-01-03",
+  "zeit": "16:00",
+  "nr": 2,
+  "ordner": "folgen/2027-01-03-2-block",
+  "video": "2027-01-03-2.mp4",
+  "cover": "2027-01-03-2.jpg",
+  "instagram": "offen",
+  "youtube": "offen"
+ },
+ {
+  "datum": "2027-01-03",
+  "zeit": "19:00",
+  "nr": 3,
+  "ordner": "folgen/2027-01-03-3-alone",
+  "video": "2027-01-03-3.mp4",
+  "cover": "2027-01-03-3.jpg",
+  "instagram": "offen",
+  "youtube": "offen"
+ }
+]

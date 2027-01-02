@@ -20,7 +20,7 @@ Vorrat ansehen: `python3 gemeinsam/eintragen.py stand`.
 |---|---|---|
 | TooFastToRead | läuft ab 3.1.2027 | toofasttoread/ANLEITUNG.md |
 | OneCutToDust | läuft ab 3.1.2027 | onecuttodust/ANLEITUNG.md |
-| BothMindset | Vorlage noch im Aufbau, hier nichts bauen | |
-| DoomPercent | Vorlage noch im Aufbau, hier nichts bauen | |
-| BrainWhatWhy | Vorlage noch im Aufbau, hier nichts bauen | |
-| ClimbOrCave | Vorlage noch im Aufbau, hier nichts bauen | |
+| BothMindset | läuft ab 3.1.2027 | bothmindset/ANLEITUNG.md |
+| DoomPercent | läuft ab 3.1.2027 | doompercent/ANLEITUNG.md |
+| BrainWhatWhy | läuft ab 3.1.2027 | brainwhatwhy/ANLEITUNG.md |
+| ClimbOrCave | läuft ab 3.1.2027 | climborcave/ANLEITUNG.md |

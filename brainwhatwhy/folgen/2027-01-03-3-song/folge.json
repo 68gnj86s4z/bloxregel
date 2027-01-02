@@ -122,22 +122,22 @@
    ]
   },
   {
-   "text": "Or sit in silence|and *wait*.",
-   "bilder": [
-    {
-     "art": "du",
-     "mood": "traurig",
-     "denk": "🕰️"
-    }
-   ]
-  },
-  {
    "text": "You could play|the song again.",
    "bilder": [
     {
      "art": "du",
      "ding": "🔊",
      "denk": "🎵"
+    }
+   ]
+  },
+  {
+   "text": "Or sit in silence|and *wait*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "traurig",
+     "denk": "🕰️"
     }
    ]
   },
@@ -368,5 +368,5 @@
    ]
   }
  ],
- "pause": 0.52
+ "pause": 0.54
 }

@@ -21,7 +21,7 @@
    "ERZ",
    "It knows only *ten seconds*|of one song.",
    "It knows only ten seconds of one song.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -29,7 +29,7 @@
    "ERZ",
    "You do not even|*like* that song.",
    "You do not even like that song.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -37,7 +37,7 @@
    "ERZ",
    "You are in the shower.|*It sings*.",
    "You are in the shower. It sings.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -45,7 +45,7 @@
    "ERZ",
    "You are in bed.|*It sings louder*.",
    "You are in bed. It sings louder.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -53,7 +53,7 @@
    "ERZ",
    "You are in math class.|It *dances*.",
    "You are in math class. It dances.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -61,7 +61,7 @@
    "ERZ",
    "In one poll, *nine out of ten* people|had it every single week.",
    "In one poll, nine out of ten people had it every single week.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -69,7 +69,7 @@
    "ERZ",
    "Scientists call it|an *earworm*.",
    "Scientists call it an earworm.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -77,23 +77,23 @@
    "ERZ",
    "So how do you|*catch* a worm|made of music?",
    "So how do you catch a worm made of music?",
-   0.3,
+   0.54,
    ""
   ],
   [
    "l9",
    "ERZ",
-   "Or sit in silence|and *wait*.",
-   "Or sit in silence and wait.",
-   0.3,
+   "You could play|the song again.",
+   "You could play the song again.",
+   0.54,
    ""
   ],
   [
    "l10",
    "ERZ",
-   "You could play|the song again.",
-   "You could play the song again.",
-   0.3,
+   "Or sit in silence|and *wait*.",
+   "Or sit in silence and wait.",
+   0.54,
    ""
   ],
   [
@@ -101,7 +101,7 @@
    "ERZ",
    "Trying not to think of it?|*Good luck*.",
    "Trying not to think of it? Good luck.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -109,7 +109,7 @@
    "ERZ",
    "Because the worm is *not* in your ears.",
    "Because the worm is not in your ears.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -117,7 +117,7 @@
    "ERZ",
    "Your brain is|*singing silently*.",
    "Your brain is singing silently.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -125,7 +125,7 @@
    "ERZ",
    "The same way you hear|*this sentence*|when you read it.",
    "The same way you hear this sentence when you read it.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -133,7 +133,7 @@
    "ERZ",
    "And to sing,|even silently,|it likes to use|one *body part*.",
    "And to sing, even silently, it likes to use one body part.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -141,7 +141,7 @@
    "ERZ",
    "Your *mouth*.",
    "Your mouth.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -149,15 +149,15 @@
    "ERZ",
    "So scientists gave people|something *ridiculous*.",
    "So scientists gave people something ridiculous.",
-   0.3,
+   0.54,
    ""
   ],
   [
    "l18",
    "ERZ",
-   "*Chewing gum*.",
-   "Chewing gum!",
-   0.3,
+   "They gave them *chewing gum*!",
+   "They gave them chewing gum!",
+   0.54,
    ""
   ],
   [
@@ -165,7 +165,7 @@
    "ERZ",
    "Ninety eight people|heard a catchy song.",
    "Ninety eight people heard a catchy song.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -173,7 +173,7 @@
    "ERZ",
    "Some of them|got *gum*.|Some got nothing.",
    "Some of them got gum. Some got nothing.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -181,7 +181,7 @@
    "ERZ",
    "And while they chewed,|the song came back *less often*.",
    "And while they chewed, the song came back less often.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -189,7 +189,7 @@
    "ERZ",
    "A busy mouth|is a *bad singer*.",
    "A busy mouth is a bad singer.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -197,7 +197,7 @@
    "ERZ",
    "No space|for a *singing worm*.",
    "No space for a singing worm.",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -205,7 +205,7 @@
    "ERZ",
    "Which song is stuck|in *your* head right now?",
    "Which song is stuck in your head right now?",
-   0.3,
+   0.54,
    ""
   ],
   [
@@ -213,7 +213,7 @@
    "ERZ",
    "Write it down.|And follow, before it *comes back*.",
    "Write it down. And follow, before it comes back.",
-   0.3,
+   0.54,
    ""
   ]
  ]

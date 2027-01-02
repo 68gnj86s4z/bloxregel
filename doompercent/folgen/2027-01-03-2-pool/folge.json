@@ -57,7 +57,7 @@
    "odds": 90
   },
   {
-   "text": "One man is stuck|in the middle of a *jump*.",
+   "text": "One boy is stuck|in the middle of a *jump*.",
    "bilder": [
     {
      "art": "held",
@@ -112,7 +112,7 @@
    "odds": 81
   },
   {
-   "text": "Not a *spoon*.|Not a *lick*.",
+   "text": "Not a *lick*.|Not a *spoon*.",
    "bilder": [
     {
      "art": "nah",
@@ -196,11 +196,48 @@
    ]
   },
   {
+   "text": "Made of *toilet paper*.|And one very brave grandpa.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🧻",
+     "von": "unten",
+     "n": 6,
+     "wer": "MIN"
+    },
+    {
+     "art": "held",
+     "mood": "worry",
+     "wer": "TEA",
+     "arme": "hoch",
+     "dinge": [
+      "⛱️",
+      "💦"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "For ten minutes,|everything is *fine*.",
+   "bilder": [
+    {
+     "art": "gruppe",
+     "mood": "ok",
+     "arme": "hoch",
+     "dinge": [
+      "⛱️",
+      "🎵",
+      "🍹"
+     ]
+    }
+   ]
+  },
+  {
    "text": "Smart.|Until the *seagulls* come.",
    "bilder": [
     {
      "art": "gefahr",
-     "ding": "🐦",
+     "ding": "🕊️",
      "von": "rechts",
      "n": 9
     }
@@ -212,12 +249,12 @@
    "bilder": [
     {
      "art": "nah",
-     "ding": "🐦",
+     "ding": "🕊️",
      "sagt": "YUMMY!"
     },
     {
      "art": "gefahr",
-     "ding": "🐦",
+     "ding": "🕊️",
      "von": "vorne",
      "n": 5,
      "wer": "NIA"
@@ -226,11 +263,28 @@
    "odds": 20
   },
   {
+   "text": "They take a bite.|And then they *bounce away*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🕊️",
+     "von": "links",
+     "n": 6
+    },
+    {
+     "art": "nah",
+     "ding": "🕊️",
+     "sagt": "BOING!",
+     "zittert": 1
+    }
+   ]
+  },
+  {
    "text": "One seagull brings|her *whole family*.",
    "bilder": [
     {
      "art": "gefahr",
-     "ding": "🐦",
+     "ding": "🕊️",
      "von": "oben",
      "n": 14
     }
@@ -290,6 +344,22 @@
      "art": "nah",
      "ding": "🥄",
      "sagt": "GULP."
+    }
+   ]
+  },
+  {
+   "text": "It tastes *amazing*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "ok",
+     "wer": "LEO",
+     "arme": "hoch",
+     "dinge": [
+      "⭐",
+      "🍋",
+      "⭐"
+     ]
     }
    ]
   },
