@@ -2,6 +2,9 @@
 Entscheid Tymon 2.1.2027, 14:40: Instagram um 12, 16 und 19 Uhr. YouTube ab 3.1.2027 bei ALLEN Kanälen vor 12 Uhr (sofort, 10:00, 10:45), ganz von allein. Alle Videos: nicht speziell für Kinder.
 Grund: gemeinsames Kontingent von Composio, frei ab 09:00 Zürich, am 2.1. schon vor 12:00 leer. Posting-Aufgaben um 12, 16 und 19 Uhr machen auf YouTube nichts mehr.
 
+«Noch nicht geprüft» heisst NICHT «fehlt»: am Vormittag zuerst mit YOUTUBE_LIST_CHANNELS (mine=true) die ID holen, customUrl vergleichen, ID hier eintragen und dann ganz normal hochladen.
+Alle Kanäle haben 3 Videos pro Tag (ab 3.1.2027 zusammen 27). Zuerst von JEDEM Kanal Video 1 hochladen und veröffentlichen, dann Video 2 und 3 aller Kanäle, damit bei knappem Kontingent kein Kanal leer ausgeht.
+
 | Kanal | Composio-Konto | Kanal-ID | Warteschlange | Branch |
 |---|---|---|---|---|
 | ZeroRulo | youtube_kmet-hazard | UC-LJ6SdDQEK702p03vS_l9Q | warteschlange.json | videos |
