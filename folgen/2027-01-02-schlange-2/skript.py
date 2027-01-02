@@ -1,0 +1,38 @@
+# ALT_ENDE=None: Animationszeit = echte Zeit, SFX-Zeit (Zeile, Versatz)
+S=[
+(0,'Z','Diese Schlange hat keinen Anfang und kein Ende.',None,[],.05),
+(0,'Z','Sie ist ein Kreis!',None,[],.2),
+(0,'Z','Seit fünfzig Jahren laufen alle im Kreis. Und keiner merkt es.',None,[],.25),
+(0,'Z','Ich sah es nur, weil ich auf einem Kaktus sass. Aua!',None,[],0.25),
+(1,'Z','Hört auf! Es gibt kein Vorne!','Hört auf! Es gibt kein vorne!',[],.2),
+(1,'X','„Unsinn! Ich bin gleich dran!“','Unsinn! Ich bin gleich dran!',[],.2),
+(1,'M','„Nein, ich bin gleich dran!“','Nein, ich bin gleich dran!',[],.12),
+(1,'N','„Nein, ich!“','Nein, ich!',[],.12),
+(1,'Z','Alle sind gleich dran. Seit fünfzig Jahren.',None,[],0.3),
+(2,'Z','Dann kam der Schlangenwärter.',None,[],.25),
+(2,'B','„Wer fragt, fliegt aus der Schlange!“','Wer fragt, fliegt aus der Schlange!',[],.2),
+(2,'Z','Äh, ich bin doch schon draussen.',None,[],.35),
+(2,'Z','Da fiel mir etwas auf: Keiner schaut je in die Mitte.',None,[],.5),
+(2,'Z','Sogar der Wärter hielt sich die Augen zu.',None,[],0.25),
+(3,'Z','Denn dort ist nur dichter Nebel.',None,[],.2),
+(3,'O','„Milo! Geh da bitte nicht rein!“','Milo! Geh da bitte nicht rein!',[],.25),
+(3,'Z','Oma hatte noch nie Angst. Bis jetzt.',None,[],.25),
+(3,'Z','Ich ging trotzdem.',None,[],.25),
+(4,'Z','Im Nebel lag ein Schuh. Ein Teddy. Ein riesiger Löffel.',None,[],.25),
+(4,'Z','Und es roch nach … Vanille?','Und es roch nach Vanille?',[],0.3),
+(4,'Z','Und dann sah ich ihn.',None,[],.3),
+(5,'Z','Einen Eisladen?!',None,[],.3),
+(5,'Z','Die ganze Welt steht für ein Eis an?',None,[],.3),
+(5,'Z','Ich klopfte. Niemand da.',None,[],.3),
+(5,'Z','Nur ein alter Zettel hing am Fenster.',None,[],.3),
+(6,'Z','Bin gleich zurück.',None,[],.3),
+(6,'Z','Der Zettel hing da seit fünfzig Jahren.',None,[],.35),
+(6,'Z','Und unten stand ein Name: Lotte.',None,[],.3),
+(7,'Z','So heisst meine Oma!',None,[],.35),
+(7,'Z','Warum hat sie nie etwas gesagt? Schreib es in die Kommentare!',None,[],.4),
+(7,'Z','Like und folge für Teil 3!','Like das Video und folge für Teil drei!',[],.15)]
+ALT_ENDE=None;AUSKLANG=[.3,.35,.35,.35,.3,.3,.45,.6]
+MUSIK=['spannend','normal','normal','spannend','still','normal','still','spannend']
+SFX=[(0,.1,'boom'),(0,(1,0),'glocken'),(0,(2,0),'whoosh'),(0,(2,.2),'schritte',(3,0)),(0,(3,0),'whoosh'),(0,(3,1.9),'boom'),(1,(0,0),'whoosh'),(1,(1,0),'whoosh'),(1,(2,0),'whoosh'),(1,(3,0),'whoosh'),(1,(3,.5),'glocken'),(1,(4,0),'boom'),
+(2,0,'schritte',(1,0)),(2,(1,0),'boom'),(2,(2,0),'whoosh'),(2,(2,1.6),'klopfen'),(2,(3,0),'whoosh'),(2,(4,0),'whoosh'),(3,0,'wind',(-1,0)),(3,(0,0),'whoosh'),(3,(1,0),'whoosh'),(3,(2,0),'whoosh'),(3,(3,0),'boom'),(3,(3,0),'schritte',(-1,0)),
+(4,0,'wind',(-1,0)),(4,(0,.3),'tuer'),(4,(0,1.5),'tuer'),(4,(0,2.5),'tuer'),(4,(1,0),'glocken'),(4,(2,0),'whoosh'),(5,.1,'glocken'),(5,(1,0),'whoosh'),(5,(2,0),'klopfen'),(5,(3,0),'whoosh'),(6,0,'wind',(-1,0)),(6,(0,0),'whoosh'),(6,(1,0),'zaehlen',(1,1.5)),(6,(2,1.5),'boom'),(7,.1,'boom'),(7,(1,0),'glocken')]

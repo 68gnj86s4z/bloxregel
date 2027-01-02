@@ -15,6 +15,12 @@ Ordner `folgen/<nr>-<name>/` mit `skript.py`, `szenen.js`, `angaben.json`. Vorla
 - Sprecher: Z (junger Erzähler), M (junge Frau), B (tiefer Bösewicht), N (Kind, hell). Weitere Stimmen in `stimmen.py` unter `R` (Supertonic 0–4 weiblich, 5–9 männlich).
 - Gesamtlänge über 60 Sekunden (`zeit.py` gibt sie als letzten Wert aus), etwa 23–27 kurze Zeilen.
 
+- Einfacher Weg (ab 2.1.2027, Vorlage `folgen/2027-01-02-schlange-1/`): `ALT_ENDE=None` und leere Anker `[]`. Dann ist Animationszeit = echte Zeit, und `SFX` darf statt einer Zeit `(Zeile, Versatz)` verwenden; `(-1,0)` ist das Szenenende. In `szenen.js` liefert `L(szene,zeile,versatz)` den Zeilenanfang und `TK(szene,zeile,t)`, ob die Zeile gerade gesprochen wird.
+- Weitere Stimmen: O (Oma), X (Mann), A (alter Mann). 32 bis 34 Zeilen ergeben etwa 62 bis 65 Sekunden.
+
+## kulisse.js (freiwillig)
+Liegt im Ordner eine `kulisse.js`, wird sie vor `szenen.js` gesetzt. Für Teil 2 und 3 einen Link auf die Datei von Teil 1 anlegen. Gute Bausteine zum Wiederverwenden: `volk` (viele einfache Figuren auf einmal), `zeichen`/`puls` (Zeichen springt auf), `traene`, `nebel`.
+
 ## szenen.js
 - `SC` = Liste: `{s:[Kameras],parts:[[ab,()=>{Aufbau;return t=>{Animation}}]],fx:[[Zeit,Stärke]],cta:Zeit}`; Kamera: [ab, Position, Blickpunkt, Position2, Blickpunkt2, Winkel].
 - `hero({x,y,z,r,s,f,shirt,pants,hair,skin,long,hat,sash,n,ns,L,R,sit,hold})`, `live(figur,t,{walk,f,talk,laugh,jump,arms,nod,turn,y})`. Gesichter: smile, sad, shock, laugh, smug, flat.

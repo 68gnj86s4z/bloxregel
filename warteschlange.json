@@ -28,5 +28,35 @@
   "cover": "teil-3.jpg",
   "instagram": "erledigt 2027-01-01 19:00 https://www.instagram.com/reel/DhqYlK9Os1M/",
   "youtube": "manuell durch Tymon (API-Upload blockiert, siehe STATUS.md)"
+ },
+ {
+  "datum": "2027-01-02",
+  "zeit": "12:00",
+  "teil": 1,
+  "ordner": "folgen/2027-01-02-schlange-1",
+  "video": "teil-1.mp4",
+  "cover": "teil-1.jpg",
+  "instagram": "offen",
+  "youtube": "offen"
+ },
+ {
+  "datum": "2027-01-02",
+  "zeit": "16:00",
+  "teil": 2,
+  "ordner": "folgen/2027-01-02-schlange-2",
+  "video": "teil-2.mp4",
+  "cover": "teil-2.jpg",
+  "instagram": "offen",
+  "youtube": "offen"
+ },
+ {
+  "datum": "2027-01-02",
+  "zeit": "19:00",
+  "teil": 3,
+  "ordner": "folgen/2027-01-02-schlange-3",
+  "video": "teil-3.mp4",
+  "cover": "teil-3.jpg",
+  "instagram": "offen",
+  "youtube": "offen"
  }
 ]

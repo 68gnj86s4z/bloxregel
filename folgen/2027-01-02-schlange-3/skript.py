@@ -1,0 +1,35 @@
+# ALT_ENDE=None: Animationszeit = echte Zeit, SFX-Zeit (Zeile, Versatz)
+S=[
+(0,'Z','Die ganze Welt wartet seit fünfzig Jahren auf meine Oma.',None,[],.05),
+(0,'Z','Und sie steht selber in der Schlange!',None,[],.25),
+(0,'Z','Oma, warum?',None,[],.3),
+(1,'O','„Ich wollte nur schnell Streusel holen.“','Ich wollte nur schnell Streusel holen.',[],.25),
+(1,'O','„Als ich zurückkam, standen da hundert Leute.“','Als ich zurückkam, standen da hundert Leute.',[],.25),
+(1,'O','„Entschuldigung, darf ich kurz durch?“','Entschuldigung, darf ich kurz durch?',[],.25),
+(1,'X','„Hinten anstellen!“','Hinten anstellen!',[],.15),
+(1,'O','„Also habe ich mich hinten angestellt.“','Also habe ich mich hinten angestellt.',[],.4),
+(2,'Z','An ihrem eigenen Laden!',None,[],.3),
+(2,'Z','Sie bekam Kinder und Enkel. Alles in der Schlange.',None,[],0.25),
+(2,'Z','Jedes Jahr wurde es ihr peinlicher. Also schwieg sie.',None,[],.25),
+(2,'Z','Und die Schlange wurde so lang, bis sie ein Kreis war.',None,[],.25),
+(3,'Z','Der Schlangenwärter hatte alles gehört.',None,[],.25),
+(3,'B','„Fünfzig Jahre! Für nichts?“','Fünfzig Jahre! Für nichts?',[],.25),
+(3,'N','„Heisst das, ich darf aufs Klo?“','Heisst das, ich darf aufs Klo?',[],0.4),
+(3,'Z','Da tat Oma das Verbotene. Sie trat aus der Schlange.',None,[],.35),
+(4,'O','„So! Wer war der Erste?“','So! Wer war der Erste?',[],.3),
+(4,'Z','Ganz langsam hob der Wärter die Hand.',None,[],.4),
+(4,'B','„Ich. Ich war sieben. Ich wollte Erdbeere.“','Ich. Ich war sieben. Ich wollte Erdbeere.',[],.3),
+(4,'Z','Darum hat er die Schlange fünfzig Jahre lang bewacht.',None,[],0.3),
+(5,'O','„Mit Streuseln?“','Mit Streuseln?',[],.5),
+(5,'Z','Er biss hinein. Und plötzlich war er wieder sieben.',None,[],0.35),
+(5,'Z','Und der strengste Mann der Welt hat geweint.',None,[],.35),
+(6,'Z','Dann gingen alle los. Ans Meer. Zum Tanzen. Endlich aufs Klo.',None,[],.25),
+(6,'Z','Nur Herr Blubb blieb sitzen.',None,[],.25),
+(7,'Z','Und an Omas Laden hängt ein neuer Zettel: Warte nicht zu lange.',None,[],.3),
+(7,'Z','Worauf wartest du schon zu lange? Schreib es in die Kommentare!',None,[],.5),
+(7,'Z','Like und folge für die nächste Welt morgen!','Like das Video und folge für die nächste Welt morgen!',[],.15)]
+ALT_ENDE=None;AUSKLANG=[.35,.45,.35,.5,.6,.6,.4,.6]
+MUSIK=['spannend','normal','still','spannend','still','still','hell','hell']
+SFX=[(0,.1,'boom'),(0,(1,0),'whoosh'),(0,(2,0),'whoosh'),(1,0,'glocken'),(1,(0,.5),'schritte',(1,0)),(1,(1,0),'whoosh'),(1,(1,1.2),'zaehlen',(2,-.2)),(1,(2,0),'klopfen'),(1,(3,0),'boom'),(1,(4,0),'schritte',(-1,0)),
+(2,(0,0),'whoosh'),(2,(1,0),'whoosh'),(2,(2,0),'whoosh'),(2,(2,.3),'zaehlen',(3,-.3)),(2,(3,0),'whoosh'),(2,(3,.3),'zaehlen',(3,2.2)),(2,(3,2.4),'glocken'),(3,(0,0),'whoosh'),(3,(1,0),'donner'),(3,(2,0),'whoosh'),(3,(3,0),'whoosh'),(3,(3,2.0),'boom'),
+(4,0,'tuer'),(4,(0,.1),'glocken'),(4,(1,0),'whoosh'),(4,(2,0),'whoosh'),(4,(3,0),'whoosh'),(5,(0,0),'whoosh'),(5,(0,.9),'glocken'),(5,(1,0),'whoosh'),(5,(1,1.2),'glocken'),(5,(2,0),'whoosh'),(6,0,'jubel',(1,0)),(6,(0,0),'whoosh'),(6,(0,1.3),'whoosh'),(6,(0,2.3),'whoosh'),(6,(0,3.2),'tuer'),(6,(1,0),'whoosh'),(6,(1,.8),'glocken'),(7,(0,0),'whoosh'),(7,(0,1.9),'glocken'),(7,0,'jubel',(1,0)),(7,(1,-.1),'glocken')]

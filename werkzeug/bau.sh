@@ -2,7 +2,7 @@
 # bau.sh <Folgenordner> vorschau | rendern | fertig
 set -e
 W="$(cd "$(dirname "$0")" && pwd)"; F="$(cd "$1" && pwd)"; B="$W/bau_$(basename "$F")"; export NO_PROXY=localhost
-mkdir -p "$B"; cp "$W"/*.py "$W"/kopf.html "$W"/ende.html "$F"/skript.py "$F"/szenen.js "$B"/; ln -sfn "$W/tts" "$B/tts"; ln -sfn "$W/node_modules" "$B/node_modules"; cd "$B"
+mkdir -p "$B"; cp "$W"/*.py "$W"/kopf.html "$W"/ende.html "$F"/skript.py "$F"/szenen.js "$B"/; [ -f "$F/kulisse.js" ] && cat "$F/kulisse.js" "$F/szenen.js" > "$B/szenen.js"; ln -sfn "$W/tts" "$B/tts"; ln -sfn "$W/node_modules" "$B/node_modules"; cd "$B"
 pkill -f "http.server 8123" || true; sleep .5; (setsid python3 -m http.server 8123 >/dev/null 2>&1 &); sleep 1
 case "$2" in
 vorschau) python3 stimmen.py 2>/dev/null; python3 zeit.py; python3 audio.py; python3 baue_html.py; rm -rf t

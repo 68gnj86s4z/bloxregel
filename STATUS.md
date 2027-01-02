@@ -8,5 +8,5 @@
 - Instagram: GEPRÜFT verbunden, Konto zerorulostory (ig_user_id 30421369900793611, Creator). Ablauf: INSTAGRAM_POST_IG_USER_MEDIA mit media_type REELS, video_url und cover_url von raw.githubusercontent.com (Branch videos), caption, share_to_feed true, is_ai_generated true (Sprecherstimme ist KI); danach INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH mit max_wait_seconds 300
 - Angabe «speziell für Kinder»: BEANTWORTET am 31.12.2026: NEIN (allgemeines Publikum, nicht nur Kinder)
 - Veröffentlichen erlaubt: ja, vom Kanalinhaber gewünscht um 12:00, 16:00 und 19:00 (Zürich); auf YouTube erst, wenn der Upload GEPRÜFT ist
-- Laufende Story: Zahlen-Story, Teil 1 auf YouTube online (31.12., vom Kanalinhaber), Teil 2 und Teil 3 fertig (folgen/02-nova, folgen/03-finale). Story ABGESCHLOSSEN; ab 2.1.2027 jeden Tag eine neue Welt
+- Laufende Story: 2.1.2027 «Die Schlange» (folgen/2027-01-02-schlange-1 bis -3), alle 3 Teile fertig und auf Branch videos; in sich ABGESCHLOSSEN. Zahlen-Story ebenfalls abgeschlossen. Jeden Tag eine neue Welt
 - Was wann gepostet wird, steht in warteschlange.json; Status je Plattform dort nachführen
