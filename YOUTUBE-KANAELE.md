@@ -8,6 +8,11 @@ Grund: gemeinsames Kontingent von Composio, frei ab 09:00 Zürich, am 2.1. schon
 | TraitFight | youtube_busk-swath | UCTWJqZwkM97k8T0OrL5yFdw | traitfight/warteschlange.json | videos-traitfight |
 | ChoiceGoneBad | youtube_reseda-broom (nur wenn in Composio aktiv) | am 3.1. mit YOUTUBE_LIST_CHANNELS mine=true holen: customUrl muss @choicegonebad sein, dann hier eintragen; sonst nichts hochladen | choicegonebad/warteschlange.json | videos-choicegonebad |
 | DoomPercent | youtube_droit-advise | UCE1uTyk8in6tCVhNkb8ddrA | doompercent/warteschlange.json (noch nicht angelegt, dann nichts tun) | videos-doompercent |
+| BothMindset | youtube_outler-scape | noch nicht geprüft: mit YOUTUBE_LIST_CHANNELS mine=true holen, customUrl muss @bothmindset sein, dann hier eintragen; sonst nichts hochladen | bothmindset/warteschlange.json (fehlt sie oder ist sie leer: nichts tun) | videos-bothmindset |
+| BrainWhatWhy | youtube_egad-rococo | noch nicht geprüft: mit YOUTUBE_LIST_CHANNELS mine=true holen, customUrl muss @brainwhatwhy sein, dann hier eintragen; sonst nichts hochladen | brainwhatwhy/warteschlange.json (fehlt sie oder ist sie leer: nichts tun) | videos-brainwhatwhy |
+| ClimbOrCave | youtube_helver-imi | noch nicht geprüft: mit YOUTUBE_LIST_CHANNELS mine=true holen, customUrl muss @climborcave sein, dann hier eintragen; sonst nichts hochladen | climborcave/warteschlange.json (fehlt sie oder ist sie leer: nichts tun) | videos-climborcave |
+| OneCutToDust | youtube_autumn-nasute | noch nicht geprüft: mit YOUTUBE_LIST_CHANNELS mine=true holen, customUrl muss @onecuttodust sein, dann hier eintragen; sonst nichts hochladen | onecuttodust/warteschlange.json (fehlt sie oder ist sie leer: nichts tun) | videos-onecuttodust |
+| TooFastToRead | youtube_salina-ulmo | noch nicht geprüft: mit YOUTUBE_LIST_CHANNELS mine=true holen, customUrl muss @toofasttoread sein, dann hier eintragen; sonst nichts hochladen | toofasttoread/warteschlange.json (fehlt sie oder ist sie leer: nichts tun) | videos-toofasttoread |
 
 ## Nachholen (danach Zeile löschen)
 - ZeroRulo, Story «Schlange» vom 2.1.: NICHT neu hochladen. Status von vx3GmqHL7dI, BSW86_oI0zU, 8s_-kPCMYRY prüfen und nur die, die noch privat sind, in dieser Reihenfolge veröffentlichen, vor der neuen Story.
