@@ -1,0 +1,529 @@
+{
+"titel": [
+"$1,000,000",
+"OR THE DOOR?"
+],
+"pille": "",
+"musik": [
+[
+"schleichen",
+0
+],
+[
+"eile",
+"ten-0.05"
+],
+[
+"dunkel",
+"dark+1.6"
+],
+[
+"jagd",
+"run-0.1"
+],
+[
+"stille",
+"run+1.3"
+],
+[
+"froh",
+"fin-0.1"
+]
+],
+"nachlauf": 1.7,
+"zeilen": [
+[
+"hook",
+"ERZ",
+"He can take one million dollars, or open the door that won't stop knocking.",
+"He can take one million dollars, or open the door that won't stop knocking.",
+0.15,
+"w"
+],
+[
+"easy",
+"ERZ",
+"Easy, right? He goes for the money.",
+"Easy, right? He goes for the money.",
+0.4,
+"w"
+],
+[
+"loud",
+"ERZ",
+"But the second he touches it, the knocking gets louder.",
+"But the second he touches it, the knocking gets louder.",
+0.25,
+"w"
+],
+[
+"sixty",
+"HOST",
+"You have sixty seconds!",
+"You have sixty seconds!",
+0.4,
+"w"
+],
+[
+"ask",
+"ERZ",
+"So he asks: who is behind that door?",
+"So he asks: who is behind that door?",
+0.45,
+"w"
+],
+[
+"meet",
+"HOST",
+"Someone who REALLY wants to meet you.",
+"Someone who really wants to meet you.",
+0.3,
+"w"
+],
+[
+"help",
+"ERZ",
+"Yeah. That does not help.",
+"Yeah. That does not help.",
+0.25,
+"w"
+],
+[
+"call",
+"ERZ",
+"So he calls for help. And the phone rings... BEHIND the door.",
+"So he calls for help. And the phone rings... behind the door.",
+0.4,
+"w"
+],
+[
+"note",
+"ERZ",
+"Then, a note slides under the door.",
+"Then, a note slides under the door.",
+0.5,
+"w"
+],
+[
+"says",
+"ERZ",
+"It says: do NOT take the money.",
+"It says: do not take the money.",
+0.4,
+"w"
+],
+[
+"hand",
+"ERZ",
+"And it is in his OWN handwriting.",
+"And it is in his own handwriting.",
+0.4,
+"w"
+],
+[
+"look",
+"ERZ",
+"So he looks at the money again. Closely.",
+"So he looks at the money again. Closely.",
+0.55,
+"w"
+],
+[
+"face",
+"ERZ",
+"Every single bill has HIS face on it.",
+"Every single bill has his face on it.",
+0.5,
+"w"
+],
+[
+"scream",
+"ERZ",
+"And every face is screaming.",
+"And every face is screaming.",
+0.3,
+"w"
+],
+[
+"ten",
+"HOST",
+"Ten seconds!",
+"Ten seconds!",
+0.4,
+"w"
+],
+[
+"dark",
+"ERZ",
+"The lights go out. And the knocking... stops.",
+"The lights go out. And the knocking... stops.",
+0.35,
+"w"
+],
+[
+"run",
+"ERZ",
+"He runs to the door, and rips it open!",
+"He runs to the door, and rips it open!",
+0.9,
+"w"
+],
+[
+"self",
+"ERZ",
+"And standing there... is himself. Just forty years older.",
+"And standing there... is himself. Just forty years older.",
+0.5,
+"w"
+],
+[
+"fin",
+"OLD",
+"FINALLY! I took the money!",
+"Finally! I took the money!",
+0.35,
+"w"
+],
+[
+"years",
+"OLD",
+"I have been knocking for forty years!",
+"I have been knocking for forty years!",
+0.2,
+"w"
+],
+[
+"what",
+"ERZ",
+"So what do they do now?",
+"So what do they do now?",
+0.35,
+"w"
+],
+[
+"leave",
+"OLD",
+"We leave! Before he opens another door!",
+"We leave! Before he opens another door!",
+0.3,
+"w"
+],
+[
+"truth",
+"ERZ",
+"Because the money was never the prize. It was the trap.",
+"Because the money was never the prize. It was the trap.",
+0.55,
+"w"
+],
+[
+"out",
+"ERZ",
+"So they both walk out. And the host needs a new player.",
+"So they both walk out. And the host needs a new player.",
+0.5,
+"w"
+],
+[
+"next",
+"HOST",
+"Oh, hello, YOU. The money... or the door?",
+"Oh, hello, you. The money... or the door?",
+0.45,
+"w"
+]
+],
+"sfx": [
+[
+"klopfnah",
+2.2
+],
+[
+"klopfnah",
+2.35
+],
+[
+"klopfnah",
+2.87
+],
+[
+"klopfnah",
+3.01
+],
+[
+"klopfnah",
+3.15
+],
+[
+"klopfnah",
+3.65
+],
+[
+"klopfnah",
+3.77
+],
+[
+"klopfnah",
+7.0
+],
+[
+"klopfnah",
+7.16
+],
+[
+"klopfnah",
+7.32
+],
+[
+"klopfnah",
+7.47
+],
+[
+"klopfnah",
+7.62
+],
+[
+"klopfnah",
+7.76
+],
+[
+"klopfnah",
+7.9
+],
+[
+"klopfnah",
+8.04
+],
+[
+"klopfnah",
+8.17
+],
+[
+"klopfnah",
+8.3
+],
+[
+"klopfnah",
+8.42
+],
+[
+"klopfnah",
+8.54
+],
+[
+"klopfnah",
+8.66
+],
+[
+"klopf",
+11.61
+],
+[
+"klopf",
+11.76
+],
+[
+"klopf",
+11.91
+],
+[
+"klopf",
+15.74
+],
+[
+"klopf",
+15.89
+],
+[
+"klopf",
+20.38
+],
+[
+"klopf",
+20.53
+],
+[
+"klopf",
+26.67
+],
+[
+"klopf",
+26.82
+],
+[
+"klopf",
+32.87
+],
+[
+"klopf",
+33.02
+],
+[
+"klopf",
+33.17
+],
+[
+"klopf",
+33.87
+],
+[
+"klopf",
+34.04
+],
+[
+"klopf",
+34.21
+],
+[
+"klopf",
+34.38
+],
+[
+"klopf",
+34.55
+],
+[
+"klopf",
+34.72
+],
+[
+"klopf",
+34.89
+],
+[
+"klopf",
+35.06
+],
+[
+"klopf",
+35.23
+],
+[
+"pop",
+0.1
+],
+[
+"glanz",
+"hook+1.05"
+],
+[
+"tick",
+"sixty+0.1",
+"ten-0.2"
+],
+[
+"tickschnell",
+"ten",
+"dark+1.5"
+],
+[
+"glocke",
+"sixty-0.05"
+],
+[
+"glocke",
+"ten-0.05"
+],
+[
+"telefon",
+"call+1.7"
+],
+[
+"papier",
+"note+0.1"
+],
+[
+"papier",
+"says-0.1"
+],
+[
+"schlag",
+"says+0.25"
+],
+[
+"schlag",
+"says+0.7"
+],
+[
+"schlag",
+"hand+0.2"
+],
+[
+"spannung",
+"look",
+"look+1.9"
+],
+[
+"schlag",
+"face"
+],
+[
+"schrei",
+"scream"
+],
+[
+"wumm",
+"dark"
+],
+[
+"lauf",
+"run",
+"run+1.1"
+],
+[
+"spannung",
+"run+0.3",
+"run+1.4"
+],
+[
+"tuerauf",
+"run+1.3"
+],
+[
+"wumm",
+"self+1.55"
+],
+[
+"glanz",
+"self+1.6"
+],
+[
+"pop",
+"self+1.9"
+],
+[
+"pop",
+"years"
+],
+[
+"spannung",
+"truth+1.4",
+"truth+2.05"
+],
+[
+"schnapp",
+"truth+2.1"
+],
+[
+"lauf",
+"out",
+"out+1.0"
+],
+[
+"tuerzu",
+"out+1.38"
+],
+[
+"pop",
+"next+1.15"
+],
+[
+"pop",
+"next+1.9"
+],
+[
+"glanz",
+"next.end-0.1"
+]
+]
+}
