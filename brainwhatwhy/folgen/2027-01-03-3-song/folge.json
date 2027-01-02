@@ -1,0 +1,372 @@
+{
+ "titel": "THE SONG THAT WON'T LEAVE",
+ "ton": -3,
+ "zeilen": [
+  {
+   "text": "A *worm* is singing|inside your head.",
+   "bilder": [
+    {
+     "art": "hirn",
+     "mood": "schock",
+     "dinge": [
+      "🪱",
+      "🎵",
+      "🎶",
+      "🎵"
+     ],
+     "sagt": "HELP!",
+     "rot": 1
+    }
+   ]
+  },
+  {
+   "text": "It knows only *ten seconds*|of one song.",
+   "bilder": [
+    {
+     "art": "zahl",
+     "bis": 10,
+     "text": "SECONDS. AGAIN AND AGAIN.",
+     "ding": "🎵"
+    }
+   ]
+  },
+  {
+   "text": "You do not even|*like* that song.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "skeptisch",
+     "denk": "👎",
+     "arm": 1
+    }
+   ]
+  },
+  {
+   "text": "You are in the shower.|*It sings*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "skeptisch",
+     "ding": "🚿",
+     "denk": "🎵"
+    }
+   ]
+  },
+  {
+   "text": "You are in bed.|*It sings louder*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "schock",
+     "ding": "🛏️",
+     "denk": "🎶"
+    }
+   ]
+  },
+  {
+   "text": "You are in math class.|It *dances*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "schock",
+     "ding": "📐",
+     "denk": "💃"
+    }
+   ]
+  },
+  {
+   "text": "In one poll, *nine out of ten* people|had it every single week.",
+   "bilder": [
+    {
+     "art": "zahl",
+     "bis": 90,
+     "text": "HAVE IT EVERY WEEK",
+     "nach": "%",
+     "ding": "🪱"
+    }
+   ],
+   "quelle": "UNIVERSITY OF READING, 2015"
+  },
+  {
+   "text": "Scientists call it|an *earworm*.",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "🪱",
+     "sagt": "EARWORM",
+     "augen": 820
+    }
+   ]
+  },
+  {
+   "text": "So how do you|*catch* a worm|made of music?",
+   "bilder": [
+    {
+     "art": "reihe",
+     "wer": [
+      [
+       "🤫",
+       "SILENCE"
+      ],
+      [
+       "🔊",
+       "LOUD MUSIC"
+      ],
+      [
+       "?",
+       "???"
+      ]
+     ],
+     "weg": null
+    }
+   ]
+  },
+  {
+   "text": "Or sit in silence|and *wait*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "traurig",
+     "denk": "🕰️"
+    }
+   ]
+  },
+  {
+   "text": "You could play|the song again.",
+   "bilder": [
+    {
+     "art": "du",
+     "ding": "🔊",
+     "denk": "🎵"
+    }
+   ]
+  },
+  {
+   "text": "Trying not to think of it?|*Good luck*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "traurig",
+     "denk": "🎵",
+     "arm": 1
+    },
+    {
+     "art": "hirn",
+     "mood": "streng",
+     "dinge": [
+      "🎵",
+      "🎶",
+      "🎵",
+      "🎶"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Because the worm is *not* in your ears.",
+   "bilder": [
+    {
+     "art": "reihe",
+     "wer": [
+      [
+       "👂",
+       "YOUR EARS"
+      ],
+      [
+       "🧠",
+       "YOUR MEMORY"
+      ],
+      [
+       "?",
+       "???"
+      ]
+     ],
+     "weg": [
+      1.1,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Your brain is|*singing silently*.",
+   "bilder": [
+    {
+     "art": "hirn",
+     "dinge": [
+      "🎤",
+      "🎵",
+      "🎤",
+      "🎶"
+     ],
+     "arm": 1
+    }
+   ]
+  },
+  {
+   "text": "The same way you hear|*this sentence*|when you read it.",
+   "bilder": [
+    {
+     "art": "fluss",
+     "dinge": [
+      "📖",
+      "💬",
+      "👀",
+      "💬"
+     ]
+    },
+    {
+     "art": "hirn",
+     "dinge": [
+      "💬",
+      "💬",
+      "💬"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And to sing,|even silently,|it likes to use|one *body part*.",
+   "bilder": [
+    {
+     "art": "fluss",
+     "dinge": [
+      "🦵",
+      "👃",
+      "👂",
+      "✋",
+      "👄"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Your *mouth*.",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "👄",
+     "sagt": "THE HIDING PLACE"
+    }
+   ]
+  },
+  {
+   "text": "So scientists gave people|something *ridiculous*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "skeptisch",
+     "ding": "🎁",
+     "denk": "?"
+    }
+   ]
+  },
+  {
+   "text": "They gave them *chewing gum*!",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "🫧",
+     "sagt": "SERIOUSLY!"
+    }
+   ],
+   "quelle": "UNIVERSITY OF READING, 2015",
+   "laut": "They gave them chewing gum!"
+  },
+  {
+   "text": "Ninety eight people|heard a catchy song.",
+   "bilder": [
+    {
+     "art": "zahl",
+     "bis": 98,
+     "text": "PEOPLE, ONE CATCHY SONG",
+     "ding": "🎧"
+    }
+   ]
+  },
+  {
+   "text": "Some of them|got *gum*.|Some got nothing.",
+   "bilder": [
+    {
+     "art": "gegen",
+     "links": [
+      "🖐️",
+      "NOTHING"
+     ],
+     "rechts": [
+      "🫧",
+      "GUM"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And while they chewed,|the song came back *less often*.",
+   "bilder": [
+    {
+     "art": "gegen",
+     "links": [
+      "😐",
+      "NO GUM"
+     ],
+     "rechts": [
+      "😬",
+      "GUM"
+     ],
+     "sieger": 1,
+     "ab": 1.3
+    }
+   ]
+  },
+  {
+   "text": "A busy mouth|is a *bad singer*.",
+   "bilder": [
+    {
+     "art": "fluss",
+     "dinge": [
+      "🎵",
+      "🪱",
+      "🎶",
+      "🎵"
+     ],
+     "raus": 1,
+     "sagt": "GET OUT!"
+    }
+   ]
+  },
+  {
+   "text": "No space|for a *singing worm*.",
+   "bilder": [
+    {
+     "art": "hirn",
+     "mood": "streng",
+     "dinge": [
+      "🪱"
+     ],
+     "sagt": "SOLD OUT"
+    }
+   ]
+  },
+  {
+   "text": "Which song is stuck|in *your* head right now?",
+   "bilder": [
+    {
+     "art": "schluss",
+     "frage": "WHICH SONG IS IT?"
+    }
+   ]
+  },
+  {
+   "text": "Write it down.|And follow, before it *comes back*.",
+   "bilder": [
+    {
+     "art": "schluss",
+     "frage": "WHICH SONG IS IT?",
+     "ab": 0.1
+    }
+   ]
+  }
+ ],
+ "pause": 0.52
+}

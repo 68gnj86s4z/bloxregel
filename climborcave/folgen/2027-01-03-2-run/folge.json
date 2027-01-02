@@ -1,0 +1,127 @@
+{
+ "titel": "100 DAYS OF RUNNING",
+ "ziel": 100,
+ "falltag": 66,
+ "ton": 2,
+ "grund": "🐕",
+ "hook": [
+  [
+   "He said he would run for 100 days.",
+   "He said he would run for one hundred days."
+  ],
+  [
+   "The reason is waiting behind the door.",
+   "The reason is waiting behind the door."
+  ]
+ ],
+ "hindernisse": [
+  {
+   "bild": "bett",
+   "tag": 2,
+   "ausrede": "It is five in the morning. Are you crazy?",
+   "antwort": "A little bit.",
+   "art": "schlag"
+  },
+  {
+   "bild": "👟",
+   "tag": 8,
+   "ausrede": "Your shoes are still wet!",
+   "antwort": "So is the road.",
+   "art": "sprung"
+  },
+  {
+   "bild": "🍩",
+   "tag": 15,
+   "ausrede": "Breakfast first. Look, donuts!",
+   "antwort": "After the run.",
+   "art": "schlag"
+  },
+  {
+   "bild": "❄️",
+   "tag": 24,
+   "ausrede": "It is freezing out there!",
+   "antwort": "Then I run faster.",
+   "art": "schlag"
+  },
+  {
+   "bild": "🛵",
+   "tag": 33,
+   "ausrede": "Just take the scooter!",
+   "antwort": "My legs still work.",
+   "art": "sprung"
+  },
+  {
+   "bild": "☀️",
+   "tag": 41,
+   "ausrede": "Now it is too hot!",
+   "antwort": "You said that about the cold.",
+   "art": "schlag"
+  },
+  {
+   "bild": "🛌",
+   "tag": 49,
+   "ausrede": "Your legs hurt. Lie down!",
+   "antwort": "They hurt less every day.",
+   "art": "sprung"
+  },
+  {
+   "bild": "🏆",
+   "tag": 58,
+   "ausrede": "You will never win a race!",
+   "antwort": "I am not racing.",
+   "art": "schlag"
+  }
+ ],
+ "zweifel": [
+  [
+   "You are too slow. Go home.",
+   "You are too slow. Go home."
+  ],
+  [
+   "Day 66. His legs said no.",
+   "Day sixty six. His legs said no. For a moment, he listened."
+  ]
+ ],
+ "aufstehen": [
+  "Slow is still moving.",
+  "Slow is still moving."
+ ],
+ "sturm": [
+  {
+   "bild": "🍩"
+  },
+  {
+   "bild": "❄️"
+  },
+  {
+   "bild": "🛵"
+  }
+ ],
+ "sieg": [
+  "Out of my way!",
+  "Out of my way!"
+ ],
+ "oben": [
+  "Day 100. Something was barking.",
+  "Day one hundred. Something behind the door was barking."
+ ],
+ "aufloesung": [
+  "HIS DOG.",
+  "Now he can finally keep up."
+ ],
+ "schluss": [
+  [
+   "a",
+   "His dog! Now he can finally keep up."
+  ],
+  [
+   "b",
+   "Would you climb, or cave?"
+  ],
+  [
+   "c",
+   "Follow, and start day one tomorrow."
+  ]
+ ],
+ "pause": 1.25
+}

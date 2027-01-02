@@ -1,0 +1,127 @@
+{
+ "titel": "100 DAYS OF GUITAR",
+ "ziel": 100,
+ "falltag": 77,
+ "ton": -2,
+ "grund": "👵",
+ "hook": [
+  [
+   "100 days. One song.",
+   "One hundred days. Only one song."
+  ],
+  [
+   "Somebody behind the door is waiting for it.",
+   "Somebody behind the door is waiting for it."
+  ]
+ ],
+ "hindernisse": [
+  {
+   "bild": "🎸",
+   "tag": 2,
+   "ausrede": "Your fingers hurt already!",
+   "antwort": "That means it works.",
+   "art": "sprung"
+  },
+  {
+   "bild": "handy",
+   "tag": 10,
+   "ausrede": "Watch someone who can really play!",
+   "antwort": "I will. In the mirror.",
+   "art": "schlag"
+  },
+  {
+   "bild": "🙉",
+   "tag": 19,
+   "ausrede": "The neighbors hate you!",
+   "antwort": "They will miss it later.",
+   "art": "schlag"
+  },
+  {
+   "bild": "pizza",
+   "tag": 28,
+   "ausrede": "Pizza is here! Practice tomorrow!",
+   "antwort": "Save me a slice.",
+   "art": "sprung"
+  },
+  {
+   "bild": "🧑‍🎤",
+   "tag": 37,
+   "ausrede": "You started too late. You are too old!",
+   "antwort": "I started. You did not.",
+   "art": "schlag"
+  },
+  {
+   "bild": "🎮",
+   "tag": 46,
+   "ausrede": "Here is an easier guitar. Press the buttons!",
+   "antwort": "Nice try.",
+   "art": "schlag"
+  },
+  {
+   "bild": "🗑️",
+   "tag": 55,
+   "ausrede": "Your guitar belongs here!",
+   "antwort": "So do your excuses.",
+   "art": "sprung"
+  },
+  {
+   "bild": "😴",
+   "tag": 64,
+   "ausrede": "You played enough. Sleep!",
+   "antwort": "One more time.",
+   "art": "schlag"
+  }
+ ],
+ "zweifel": [
+  [
+   "You still play it wrong.",
+   "You still play it wrong."
+  ],
+  [
+   "Day 77. He put the guitar down.",
+   "Day seventy seven. He put the guitar down. And it was quiet."
+  ]
+ ],
+ "aufstehen": [
+  "Wrong is how right begins.",
+  "Wrong is how right begins."
+ ],
+ "sturm": [
+  {
+   "bild": "🙉"
+  },
+  {
+   "bild": "pizza"
+  },
+  {
+   "bild": "🗑️"
+  }
+ ],
+ "sieg": [
+  "Now listen to this!",
+  "Now listen to this!"
+ ],
+ "oben": [
+  "Day 100. He opened the door and played.",
+  "Day one hundred. He opened the door, and played."
+ ],
+ "aufloesung": [
+  "GRANDMA.",
+  "It was her wedding song."
+ ],
+ "schluss": [
+  [
+   "a",
+   "Grandma. It was her wedding song."
+  ],
+  [
+   "b",
+   "Would you climb, or cave?"
+  ],
+  [
+   "c",
+   "Follow, and start day one tomorrow."
+  ]
+ ],
+ "pause": 1.05
+}

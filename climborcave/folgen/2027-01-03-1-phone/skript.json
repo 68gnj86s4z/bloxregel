@@ -1,0 +1,236 @@
+{
+ "titel": [
+  "100 DAYS WITHOUT SCROLLING",
+  ""
+ ],
+ "pille": "",
+ "nachlauf": 1.3,
+ "musik": [],
+ "sfx": [],
+ "stimmen": {
+  "DIS": [
+   7,
+   1.12,
+   1.0,
+   3.5,
+   "klar"
+  ],
+  "EXC": [
+   9,
+   1.0,
+   1.04,
+   4,
+   "comic"
+  ]
+ },
+ "zeilen": [
+  [
+   "h0",
+   "ERZ",
+   "100 days. No scrolling.",
+   "One hundred days. No scrolling.",
+   0.12,
+   ""
+  ],
+  [
+   "h1",
+   "ERZ",
+   "Nobody told him what is behind the door.",
+   "Nobody told him what is behind the door.",
+   0.15,
+   ""
+  ],
+  [
+   "x0",
+   "EXC",
+   "Stay in bed. Just five minutes!",
+   "Stay in bed. Just five minutes!",
+   0.25,
+   ""
+  ],
+  [
+   "k0",
+   "DIS",
+   "Five minutes is a lie.",
+   "Five minutes is a lie.",
+   0.55,
+   ""
+  ],
+  [
+   "x1",
+   "EXC",
+   "You have 99 new likes!",
+   "You have ninety nine new likes!",
+   0.85,
+   ""
+  ],
+  [
+   "k1",
+   "DIS",
+   "They can wait.",
+   "They can wait.",
+   0.55,
+   ""
+  ],
+  [
+   "x2",
+   "EXC",
+   "One more game. Only one!",
+   "One more game. Only one!",
+   0.85,
+   ""
+  ],
+  [
+   "k2",
+   "DIS",
+   "It is never one.",
+   "It is never one.",
+   0.55,
+   ""
+  ],
+  [
+   "x3",
+   "EXC",
+   "The next episode starts in three, two...",
+   "The next episode starts in three, two...",
+   0.85,
+   ""
+  ],
+  [
+   "k3",
+   "DIS",
+   "Then watch it without me.",
+   "Then watch it without me.",
+   0.55,
+   ""
+  ],
+  [
+   "x4",
+   "EXC",
+   "You look tired. Sit down!",
+   "You look tired. Sit down!",
+   0.85,
+   ""
+  ],
+  [
+   "k4",
+   "DIS",
+   "I rest at the top.",
+   "I rest at the top.",
+   0.55,
+   ""
+  ],
+  [
+   "x5",
+   "EXC",
+   "It is raining. Stay inside!",
+   "It is raining. Stay inside!",
+   0.85,
+   ""
+  ],
+  [
+   "k5",
+   "DIS",
+   "It is only water.",
+   "It is only water.",
+   0.55,
+   ""
+  ],
+  [
+   "x6",
+   "EXC",
+   "Ding! Somebody needs you!",
+   "Ding! Somebody needs you!",
+   0.85,
+   ""
+  ],
+  [
+   "k6",
+   "DIS",
+   "Nobody ever does.",
+   "Nobody ever does.",
+   0.55,
+   ""
+  ],
+  [
+   "x7",
+   "EXC",
+   "Everybody is online. You are alone!",
+   "Everybody is online. You are alone!",
+   0.85,
+   ""
+  ],
+  [
+   "k7",
+   "DIS",
+   "Maybe. But I am moving.",
+   "Maybe. But I am moving.",
+   0.55,
+   ""
+  ],
+  [
+   "f0",
+   "EXC",
+   "Just skip today. Nobody will notice.",
+   "Just skip today. Nobody will notice.",
+   1.0,
+   ""
+  ],
+  [
+   "f1",
+   "ERZ",
+   "Day 71. Nobody was watching. He almost stopped.",
+   "Day seventy one. Nobody was watching. He almost stopped.",
+   0.5,
+   ""
+  ],
+  [
+   "r0",
+   "DIS",
+   "I will notice.",
+   "I will notice.",
+   0.9,
+   ""
+  ],
+  [
+   "v0",
+   "DIS",
+   "No more excuses!",
+   "No more excuses!",
+   3.6,
+   ""
+  ],
+  [
+   "z0",
+   "ERZ",
+   "Day 100. He opened the door.",
+   "Day one hundred. He opened the door.",
+   1.3,
+   ""
+  ],
+  [
+   "e0",
+   "ERZ",
+   "a",
+   "Real friends! They were there the whole time.",
+   0.75,
+   ""
+  ],
+  [
+   "e1",
+   "ERZ",
+   "b",
+   "Would you climb, or cave?",
+   0.45,
+   ""
+  ],
+  [
+   "e2",
+   "ERZ",
+   "c",
+   "Follow, and start day one tomorrow.",
+   0.45,
+   ""
+  ]
+ ]
+}

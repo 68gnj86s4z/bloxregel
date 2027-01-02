@@ -1,0 +1,387 @@
+{
+ "titel": "WHO IS THAT ON THE RECORDING?",
+ "ton": 2,
+ "zeilen": [
+  {
+   "text": "There is a *stranger*|living in your phone.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "schock",
+     "ding": "📱",
+     "denk": "👤"
+    }
+   ]
+  },
+  {
+   "text": "You press play.|And somebody *stole your voice*.",
+   "bilder": [
+    {
+     "art": "du",
+     "ding": "🎙️",
+     "denk": "🎵",
+     "dann": [
+      1.3,
+      "schock",
+      "?"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Same words. Same jokes.|*Wrong person*.",
+   "bilder": [
+    {
+     "art": "gegen",
+     "links": [
+      "😎",
+      "IN YOUR HEAD"
+     ],
+     "rechts": [
+      "🤡",
+      "ON THE PHONE"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It sounds higher.|Thinner.|*Embarrassing*.",
+   "bilder": [
+    {
+     "art": "hirn",
+     "mood": "ups",
+     "dinge": [
+      "🎈",
+      "🐭",
+      "🎺"
+     ],
+     "sagt": "IS THAT ME?",
+     "rot": 1
+    }
+   ]
+  },
+  {
+   "text": "So who is *lying*?",
+   "bilder": [
+    {
+     "art": "reihe",
+     "wer": [
+      [
+       "📱",
+       "THE PHONE"
+      ],
+      [
+       "👂",
+       "YOUR EARS"
+      ],
+      [
+       "?",
+       "???"
+      ]
+     ],
+     "weg": null
+    }
+   ]
+  },
+  {
+   "text": "You test it again.|And again. *Still awful*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "traurig",
+     "ding": "📱",
+     "denk": "🤢",
+     "arm": 1
+    },
+    {
+     "art": "zahl",
+     "bis": 7,
+     "text": "TIMES. STILL AWFUL.",
+     "ding": "📱"
+    }
+   ]
+  },
+  {
+   "text": "Your friends say|the recording is *right*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "traurig",
+     "ding": "🧑‍🤝‍🧑",
+     "denk": "🙄"
+    }
+   ]
+  },
+  {
+   "text": "So the phone is *innocent*.",
+   "bilder": [
+    {
+     "art": "reihe",
+     "wer": [
+      [
+       "📱",
+       "THE PHONE"
+      ],
+      [
+       "👂",
+       "YOUR EARS"
+      ],
+      [
+       "?",
+       "???"
+      ]
+     ],
+     "weg": [
+      0.7,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Which leaves *you*.",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "👂",
+     "sagt": "SUSPECT NUMBER ONE",
+     "augen": 880
+    }
+   ]
+  },
+  {
+   "text": "When others talk,|the sound takes *one road*.",
+   "bilder": [
+    {
+     "art": "gegen",
+     "links": [
+      "🗣️",
+      "THEM"
+     ],
+     "rechts": [
+      "👂",
+      "YOUR EAR"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Through *the air*.",
+   "bilder": [
+    {
+     "art": "fluss",
+     "dinge": [
+      "💨",
+      "🎵",
+      "💨",
+      "🎶"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Out of a mouth.|Across the room.|*Into your ear*.",
+   "bilder": [
+    {
+     "art": "fluss",
+     "dinge": [
+      "🗣️",
+      "💨",
+      "👂"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But when you talk,|there is a *secret second road*.",
+   "bilder": [
+    {
+     "art": "hirn",
+     "mood": "",
+     "dinge": [
+      "❓",
+      "🛣️",
+      "❓",
+      "🛣️"
+     ],
+     "arm": 1
+    }
+   ]
+  },
+  {
+   "text": "It goes straight|through your *skull*.",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "💀",
+     "sagt": "THE SECRET ROAD"
+    }
+   ]
+  },
+  {
+   "text": "Try it. Close both ears|and *say your name*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "schock",
+     "arm": 1,
+     "denk": "🔊"
+    }
+   ]
+  },
+  {
+   "text": "Your whole head|is *humming*.",
+   "bilder": [
+    {
+     "art": "hirn",
+     "dinge": [
+      "🎵",
+      "🎶",
+      "🎵",
+      "🎶"
+     ],
+     "arm": 1
+    }
+   ]
+  },
+  {
+   "text": "Bones carry|the *deep tones* best.",
+   "bilder": [
+    {
+     "art": "gegen",
+     "links": [
+      "🎻",
+      "HIGH"
+     ],
+     "rechts": [
+      "🥁",
+      "DEEP"
+     ],
+     "sieger": 1,
+     "ab": 1.2
+    }
+   ]
+  },
+  {
+   "text": "So your whole life|you heard a *deeper you*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "skeptisch",
+     "denk": "🦁"
+    }
+   ]
+  },
+  {
+   "text": "The phone has *no skull*.|So the deep part is missing.",
+   "bilder": [
+    {
+     "art": "gegen",
+     "links": [
+      "💀",
+      "YOU"
+     ],
+     "rechts": [
+      "📱",
+      "NO SKULL"
+     ]
+    },
+    {
+     "art": "enthuellt",
+     "ding": "📱",
+     "sagt": "NO BONES!"
+    }
+   ]
+  },
+  {
+   "text": "A *bonus version*|only you can hear.",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "🎧",
+     "sagt": "ONLY FOR YOU"
+    }
+   ]
+  },
+  {
+   "text": "Everyone else|only knows the *other one*.",
+   "bilder": [
+    {
+     "art": "du",
+     "ding": "🧑‍🤝‍🧑",
+     "denk": "📱"
+    }
+   ]
+  },
+  {
+   "text": "Now the best part.|Scientists mixed people's own voices|into a *secret test*.",
+   "bilder": [
+    {
+     "art": "fluss",
+     "dinge": [
+      "🎙️",
+      "🔊",
+      "🗣️",
+      "🎵",
+      "📼"
+     ]
+    }
+   ],
+   "quelle": "HUGHES & HARRISON, 2013"
+  },
+  {
+   "text": "Nobody told them.|And they rated|*their own voice*...",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "",
+     "denk": "⭐",
+     "ding": "📋"
+    },
+    {
+     "art": "zahl",
+     "bis": 80,
+     "text": "PEOPLE TESTED",
+     "ding": "🎧"
+    }
+   ]
+  },
+  {
+   "text": "*Better* than others did.",
+   "bilder": [
+    {
+     "art": "hirn",
+     "dinge": [
+      "⭐",
+      "❤️",
+      "⭐",
+      "❤️"
+     ],
+     "sagt": "THEY LIKED IT!",
+     "arm": 1
+    }
+   ]
+  },
+  {
+   "text": "So do you *hate* your voice?|Or are you just *surprised*?",
+   "bilder": [
+    {
+     "art": "schluss",
+     "frage": "HATE IT OR LOVE IT?"
+    }
+   ]
+  },
+  {
+   "text": "Tell me below. And follow,|your brain has *more secrets*.",
+   "bilder": [
+    {
+     "art": "schluss",
+     "frage": "HATE IT OR LOVE IT?",
+     "ab": 0.1
+    }
+   ]
+  }
+ ],
+ "pause": 0.38
+}

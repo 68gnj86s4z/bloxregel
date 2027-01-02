@@ -1,0 +1,236 @@
+{
+ "titel": [
+  "100 DAYS OF GUITAR",
+  ""
+ ],
+ "pille": "",
+ "nachlauf": 1.3,
+ "musik": [],
+ "sfx": [],
+ "stimmen": {
+  "DIS": [
+   7,
+   1.12,
+   1.0,
+   3.5,
+   "klar"
+  ],
+  "EXC": [
+   9,
+   1.0,
+   1.04,
+   4,
+   "comic"
+  ]
+ },
+ "zeilen": [
+  [
+   "h0",
+   "ERZ",
+   "100 days. One song.",
+   "One hundred days. Only one song.",
+   0.12,
+   ""
+  ],
+  [
+   "h1",
+   "ERZ",
+   "Somebody behind the door is waiting for it.",
+   "Somebody behind the door is waiting for it.",
+   0.15,
+   ""
+  ],
+  [
+   "x0",
+   "EXC",
+   "Your fingers hurt already!",
+   "Your fingers hurt already!",
+   0.25,
+   ""
+  ],
+  [
+   "k0",
+   "DIS",
+   "That means it works.",
+   "That means it works.",
+   0.55,
+   ""
+  ],
+  [
+   "x1",
+   "EXC",
+   "Watch someone who can really play!",
+   "Watch someone who can really play!",
+   1.05,
+   ""
+  ],
+  [
+   "k1",
+   "DIS",
+   "I will. In the mirror.",
+   "I will. In the mirror.",
+   0.55,
+   ""
+  ],
+  [
+   "x2",
+   "EXC",
+   "The neighbors hate you!",
+   "The neighbors hate you!",
+   1.05,
+   ""
+  ],
+  [
+   "k2",
+   "DIS",
+   "They will miss it later.",
+   "They will miss it later.",
+   0.55,
+   ""
+  ],
+  [
+   "x3",
+   "EXC",
+   "Pizza is here! Practice tomorrow!",
+   "Pizza is here! Practice tomorrow!",
+   1.05,
+   ""
+  ],
+  [
+   "k3",
+   "DIS",
+   "Save me a slice.",
+   "Save me a slice.",
+   0.55,
+   ""
+  ],
+  [
+   "x4",
+   "EXC",
+   "You started too late. You are too old!",
+   "You started too late. You are too old!",
+   1.05,
+   ""
+  ],
+  [
+   "k4",
+   "DIS",
+   "I started. You did not.",
+   "I started. You did not.",
+   0.55,
+   ""
+  ],
+  [
+   "x5",
+   "EXC",
+   "Here is an easier guitar. Press the buttons!",
+   "Here is an easier guitar. Press the buttons!",
+   1.05,
+   ""
+  ],
+  [
+   "k5",
+   "DIS",
+   "Nice try.",
+   "Nice try.",
+   0.55,
+   ""
+  ],
+  [
+   "x6",
+   "EXC",
+   "Your guitar belongs here!",
+   "Your guitar belongs here!",
+   1.05,
+   ""
+  ],
+  [
+   "k6",
+   "DIS",
+   "So do your excuses.",
+   "So do your excuses.",
+   0.55,
+   ""
+  ],
+  [
+   "x7",
+   "EXC",
+   "You played enough. Sleep!",
+   "You played enough. Sleep!",
+   1.05,
+   ""
+  ],
+  [
+   "k7",
+   "DIS",
+   "One more time.",
+   "One more time.",
+   0.55,
+   ""
+  ],
+  [
+   "f0",
+   "EXC",
+   "You still play it wrong.",
+   "You still play it wrong.",
+   1.0,
+   ""
+  ],
+  [
+   "f1",
+   "ERZ",
+   "Day 77. He put the guitar down.",
+   "Day seventy seven. He put the guitar down. And it was quiet.",
+   0.5,
+   ""
+  ],
+  [
+   "r0",
+   "DIS",
+   "Wrong is how right begins.",
+   "Wrong is how right begins.",
+   0.9,
+   ""
+  ],
+  [
+   "v0",
+   "DIS",
+   "Now listen to this!",
+   "Now listen to this!",
+   3.6,
+   ""
+  ],
+  [
+   "z0",
+   "ERZ",
+   "Day 100. He opened the door and played.",
+   "Day one hundred. He opened the door, and played.",
+   1.3,
+   ""
+  ],
+  [
+   "e0",
+   "ERZ",
+   "a",
+   "Grandma. It was her wedding song.",
+   0.75,
+   ""
+  ],
+  [
+   "e1",
+   "ERZ",
+   "b",
+   "Would you climb, or cave?",
+   0.45,
+   ""
+  ],
+  [
+   "e2",
+   "ERZ",
+   "c",
+   "Follow, and start day one tomorrow.",
+   0.45,
+   ""
+  ]
+ ]
+}

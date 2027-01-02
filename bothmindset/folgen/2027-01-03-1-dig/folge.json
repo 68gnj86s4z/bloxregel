@@ -1,0 +1,11 @@
+{
+ "szenen": [
+  "graben",
+  "regen",
+  "fallen",
+  "luecke"
+ ],
+ "haken": "ONLY ONE OF THEM GETS IT",
+ "ton": 0,
+ "tempo": 0.925
+}

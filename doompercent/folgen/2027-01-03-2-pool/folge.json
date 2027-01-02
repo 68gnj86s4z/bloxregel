@@ -1,0 +1,383 @@
+{
+ "titel": "THE POOL TURNS INTO JELLY",
+ "ort": {
+  "wand": "#6ec6e6",
+  "wand2": "#c9f0ee",
+  "boden": "#39b37a",
+  "himmel": 1,
+  "deko": [
+   [
+    "🏖️",
+    170,
+    1290,
+    260
+   ],
+   [
+    "🌴",
+    940,
+    1230,
+    330
+   ]
+  ]
+ },
+ "ton": 2,
+ "zeilen": [
+  {
+   "text": "The pool just *turned green*.|And now it *wobbles*.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🟩",
+     "sagt": "WOBBLE!",
+     "zittert": 1
+    },
+    {
+     "art": "gruppe",
+     "mood": "worry",
+     "lx": 0
+    }
+   ]
+  },
+  {
+   "text": "Forty people are|*stuck in jelly*.",
+   "bilder": [
+    {
+     "art": "gruppe",
+     "mood": "scream",
+     "arme": "hoch",
+     "dinge": [
+      "🟢",
+      "🟢",
+      "🩱",
+      "🟢",
+      "🤿"
+     ]
+    }
+   ],
+   "odds": 90
+  },
+  {
+   "text": "One man is stuck|in the middle of a *jump*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "scream",
+     "wer": "LEO",
+     "kopf": 1,
+     "arme": "hoch",
+     "dinge": [
+      "💦",
+      "🟢"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobody knows|who *did this*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "arme": "kopf",
+     "dinge": [
+      "❓",
+      "🟢",
+      "❓"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The lifeguard has|only *one rule*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "wer": "TEA",
+     "arme": "zeigt",
+     "hand": "📢"
+    }
+   ]
+  },
+  {
+   "text": "Do *not* eat it.",
+   "bilder": [
+    {
+     "art": "regel",
+     "nr": 1,
+     "text": "DO NOT *EAT* THE POOL",
+     "ding": "🥄"
+    }
+   ],
+   "odds": 81
+  },
+  {
+   "text": "Not a *spoon*.|Not a *lick*.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "👅",
+     "sagt": "NO!"
+    },
+    {
+     "art": "nah",
+     "ding": "🥄",
+     "sagt": "NO!"
+    }
+   ]
+  },
+  {
+   "text": "It smells like *lime*.|This will be hard.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "ok",
+     "wer": "LEO",
+     "hand": "🥄",
+     "dinge": [
+      "🍋‍🟩",
+      "🍋‍🟩"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Because jelly|*hates* the sun.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "☀️",
+     "von": "oben",
+     "z": 600
+    },
+    {
+     "art": "nah",
+     "ding": "🫠",
+     "sagt": "IT MELTS!"
+    }
+   ],
+   "odds": 70
+  },
+  {
+   "text": "And it is going to be|a *very hot day*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🔥",
+     "von": "unten",
+     "n": 6,
+     "wer": "MIN"
+    }
+   ],
+   "odds": 55
+  },
+  {
+   "text": "If it melts, everybody *sinks*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🫠",
+     "von": "oben",
+     "n": 6,
+     "wer": "NIA"
+    }
+   ]
+  },
+  {
+   "text": "So Min builds|a *huge umbrella*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "ok",
+     "wer": "MIN",
+     "arme": "hoch",
+     "hand": "⛱️"
+    }
+   ]
+  },
+  {
+   "text": "Smart.|Until the *seagulls* come.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🐦",
+     "von": "rechts",
+     "n": 9
+    }
+   ],
+   "odds": 34
+  },
+  {
+   "text": "They did *not* hear|the rule.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🐦",
+     "sagt": "YUMMY!"
+    },
+    {
+     "art": "gefahr",
+     "ding": "🐦",
+     "von": "vorne",
+     "n": 5,
+     "wer": "NIA"
+    }
+   ],
+   "odds": 20
+  },
+  {
+   "text": "One seagull brings|her *whole family*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🐦",
+     "von": "oben",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "text": "Now the pool has *holes*.|And the slide is *sinking*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🛝",
+     "von": "oben",
+     "z": 560
+    },
+    {
+     "art": "gruppe",
+     "mood": "scream",
+     "arme": "hoch"
+    }
+   ],
+   "odds": 12
+  },
+  {
+   "text": "Leo looks at his *spoon*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "wer": "LEO",
+     "hand": "🥄"
+    }
+   ]
+  },
+  {
+   "text": "The rule says *no*.|The odds say *six*.",
+   "bilder": [
+    {
+     "art": "regel",
+     "nr": 1,
+     "text": "DO NOT *EAT* THE POOL",
+     "ding": "🥄",
+     "mood": "scream"
+    },
+    {
+     "art": "held",
+     "mood": "scream",
+     "wer": "LEO",
+     "hand": "🥄"
+    }
+   ],
+   "odds": 6
+  },
+  {
+   "text": "So he takes|*one big bite*.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🥄",
+     "sagt": "GULP."
+    }
+   ]
+  },
+  {
+   "text": "Nothing happens.|Then his foot is *free*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "wer": "LEO",
+     "arme": "kopf"
+    },
+    {
+     "art": "nah",
+     "ding": "🦶",
+     "sagt": "FREE!"
+    }
+   ]
+  },
+  {
+   "text": "And then all forty people|start to *eat*.",
+   "bilder": [
+    {
+     "art": "gruppe",
+     "mood": "ok",
+     "arme": "halt",
+     "dinge": [
+      "🥄",
+      "🥄",
+      "🥄",
+      "🟢",
+      "🥄"
+     ]
+    }
+   ],
+   "odds": 47
+  },
+  {
+   "text": "They eat themselves *free*.",
+   "bilder": [
+    {
+     "art": "gruppe",
+     "mood": "ok",
+     "arme": "hoch",
+     "dinge": [
+      "🎉",
+      "🥄",
+      "🎉"
+     ]
+    }
+   ],
+   "odds": 95
+  },
+  {
+   "text": "But who made the jelly?|Look at the *tiny wet feet*.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🐾",
+     "sagt": "NO WAY..."
+    }
+   ]
+  },
+  {
+   "text": "The *hamster*.|And he bought *more powder*.",
+   "bilder": [
+    {
+     "art": "hamster",
+     "ding": "📦"
+    },
+    {
+     "art": "nah",
+     "ding": "📦",
+     "sagt": "FLAVOR: CHERRY"
+    }
+   ],
+   "odds": 2
+  },
+  {
+   "text": "Would you *eat* the pool?|Follow, to survive the next one.",
+   "bilder": [
+    {
+     "art": "schluss",
+     "frage": "EAT IT OR WAIT?",
+     "ab": 1.3
+    }
+   ]
+  }
+ ],
+ "pause": 0.46
+}

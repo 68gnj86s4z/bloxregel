@@ -1,0 +1,6 @@
+# BothMindset: Anleitung
+Zwei weisse Figuren, gleiche Aufgabe, andere Haltung. Ohne Stimme. Eine Folge = 4 Szenen + Schluss. `folge.json`: szenen, haken (Zeile unter dem Titel), frage [Zeile 1, Zeile 2], tempo (0.88–1, regelt die Länge), ton, titel {szene:'ANDERER TITEL'}.
+- Vorhandene Szenen (werkzeug/film.js und szenen.js, Dauer und Klänge in szenen.json): block baum treppe kette graben regen fallen luecke zusammen last wand teilen.
+- Alle 12 sind am 3.1.2027 verbraucht. Neue Folgen brauchen neue Szenen: je Folge mindestens 3 neue, höchstens 1 alte. Neue Szenen nach dem Muster in szenen.js schreiben (obere Bahn = falsche Haltung, untere = richtige, am Schluss geht unten das Licht an) und in szenen.json eintragen. Immer mit `bilder` prüfen.
+- Hilfen: walk, stand, sit, liegt, geher(x0,x1,abzeit,tempo,y,t), mode(a,b,k), greift, light, bx, ball, bahn, splitter/burst, M3 als dritte Figur.
+- Ideen: Angeln (Netz knüpfen statt springen), Kerze im Wind (Hand davor), Schlüsselbund (jeden Schlüssel probieren), Seilziehen (loslassen), Spiegel (mit sich selbst vergleichen), Berg (Blick nach oben oder auf den nächsten Schritt), Eimer mit Loch (flicken statt schneller füllen), zwei Hasen jagen (einer genügt), Säge (zuerst schärfen), Dominosteine, Brücke abbrechen oder reparieren, Streit um die Leiter (teilen).

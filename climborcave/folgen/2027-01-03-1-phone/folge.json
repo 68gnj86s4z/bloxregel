@@ -1,0 +1,128 @@
+{
+ "titel": "100 DAYS WITHOUT SCROLLING",
+ "ziel": 100,
+ "falltag": 71,
+ "ton": 0,
+ "grund": "🧑‍🤝‍🧑",
+ "hook": [
+  [
+   "100 days. No scrolling.",
+   "One hundred days. No scrolling."
+  ],
+  [
+   "Nobody told him what is behind the door.",
+   "Nobody told him what is behind the door."
+  ]
+ ],
+ "hindernisse": [
+  {
+   "bild": "bett",
+   "tag": 3,
+   "ausrede": "Stay in bed. Just five minutes!",
+   "antwort": "Five minutes is a lie.",
+   "art": "schlag"
+  },
+  {
+   "bild": "handy",
+   "tag": 9,
+   "ausrede": "You have 99 new likes!",
+   "antwort": "They can wait.",
+   "art": "schlag",
+   "ausrede_laut": "You have ninety nine new likes!"
+  },
+  {
+   "bild": "🎮",
+   "tag": 17,
+   "ausrede": "One more game. Only one!",
+   "antwort": "It is never one.",
+   "art": "sprung"
+  },
+  {
+   "bild": "📺",
+   "tag": 26,
+   "ausrede": "The next episode starts in three, two...",
+   "antwort": "Then watch it without me.",
+   "art": "schlag"
+  },
+  {
+   "bild": "🛋️",
+   "tag": 34,
+   "ausrede": "You look tired. Sit down!",
+   "antwort": "I rest at the top.",
+   "art": "sprung"
+  },
+  {
+   "bild": "🌧️",
+   "tag": 43,
+   "ausrede": "It is raining. Stay inside!",
+   "antwort": "It is only water.",
+   "art": "schlag"
+  },
+  {
+   "bild": "🔔",
+   "tag": 52,
+   "ausrede": "Ding! Somebody needs you!",
+   "antwort": "Nobody ever does.",
+   "art": "sprung"
+  },
+  {
+   "bild": "👥",
+   "tag": 61,
+   "ausrede": "Everybody is online. You are alone!",
+   "antwort": "Maybe. But I am moving.",
+   "art": "schlag"
+  }
+ ],
+ "zweifel": [
+  [
+   "Just skip today. Nobody will notice.",
+   "Just skip today. Nobody will notice."
+  ],
+  [
+   "Day 71. Nobody was watching. He almost stopped.",
+   "Day seventy one. Nobody was watching. He almost stopped."
+  ]
+ ],
+ "aufstehen": [
+  "I will notice.",
+  "I will notice."
+ ],
+ "sturm": [
+  {
+   "bild": "handy"
+  },
+  {
+   "bild": "📺"
+  },
+  {
+   "bild": "🎮"
+  }
+ ],
+ "sieg": [
+  "No more excuses!",
+  "No more excuses!"
+ ],
+ "oben": [
+  "Day 100. He opened the door.",
+  "Day one hundred. He opened the door."
+ ],
+ "aufloesung": [
+  "REAL FRIENDS.",
+  "They were there the whole time."
+ ],
+ "schluss": [
+  [
+   "a",
+   "Real friends! They were there the whole time."
+  ],
+  [
+   "b",
+   "Would you climb, or cave?"
+  ],
+  [
+   "c",
+   "Follow, and start day one tomorrow."
+  ]
+ ],
+ "pause": 0.85
+}

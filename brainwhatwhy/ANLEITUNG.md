@@ -1,0 +1,7 @@
+# BrainWhatWhy: Anleitung
+Ein Alltagsrätsel des Gehirns als kleiner Krimi. Nur `folge.json` und `angaben.json` schreiben; Vorlagen: folgen/2027-01-03-1-door, -2-voice, -3-song (26 Zeilen, je 1–2 Bilder).
+- WICHTIG: Jede Aussage muss stimmen. Vorher mit WebSearch eine echte Studie suchen, `quelle` (UNIVERSITÄT, JAHR) bei der Zeile angeben und Quellen in angaben.json nennen. Widersprüche ehrlich erwähnen. Keine Gesundheitsratschläge, keine Diagnosen.
+- `text`: | trennt Einblendungen, *…* hebt hervor, höchstens 30 Zeichen je Einblendung. `laut`, falls anders gesprochen. `pause` 0.3–0.55 regelt die Länge (61–70 s).
+- Bilder (`art`): du {mood ''|schock|traurig|skeptisch, denk, ding, lauf, arm, dann:[s,mood,denk]}, hirn {mood ''|ups|streng, dinge, sagt, rot, arm}, reihe {wer:[[emoji,NAME]..], weg:[s je Verdächtiger]}, enthuellt {ding, sagt, augen:y}, gegen {links, rechts, sieger, ab}, zahl {von,bis,vor,nach,text,ding}, fluss {dinge, raus, sagt}, schluss {frage, ab}. '🚪' zeichnet die Tür mit Gesicht.
+- Aufbau: seltsame Behauptung, 3 Verdächtige, einer fällt weg, Enthüllung bei ca. 60 %, Versuch der Forscher, Dreh, Frage und Aufruf zum Folgen.
+- Ideen: warum Zeit beim Warten langsam vergeht, Déjà-vu, warum man sich selbst nicht kitzeln kann, warum man Gesichter in Steckdosen sieht, warum Gähnen ansteckt, warum man Namen vergisst, warum das Handy in der Tasche «vibriert», warum der Rückweg kürzer wirkt.

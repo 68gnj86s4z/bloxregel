@@ -3,7 +3,7 @@ import * as T from 'three';import RAPIER from 'rapier';import{SORTEN}from'./sort
 await RAPIER.init();const C=window.C,F=SORTEN[FO.sorte];if(!F)throw Error('Sorte fehlt: '+FO.sorte);
 const g=C.getContext('2d'),PI=Math.PI,S=Math.sin,cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
 const rnd=s=>{let a=s;return()=>{a=a*16807%2147483647;return a/2147483647}};
-const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(1080,1920);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.12;
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(900,1600);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.12;
 const W=new T.Scene();W.background=new T.Color('#1b1c22');W.fog=new T.Fog('#1b1c22',14,26);
 const cam=new T.PerspectiveCamera(30,1080/1920,.1,60);
 const key=new T.DirectionalLight('#fff3e2',3.4);key.position.set(4.5,8,5);key.castShadow=true;key.shadow.mapSize.set(2048,2048);Object.assign(key.shadow.camera,{left:-4,right:4,top:5,bottom:-3,near:1,far:20});key.shadow.bias=-.0006;key.shadow.normalBias=.02;key.shadow.radius=5;W.add(key);
@@ -100,7 +100,7 @@ window.frame=t=>{mi=0;MS.forEach(k=>k.visible=false);SP.visible=false;
  const s0=hook?-1:nach;if(s0>0&&s0<.9){SP.visible=true;const n=[60,160,260,340,420][sg];spr.forEach((p,i)=>{const on=i<n;dm.position.set(p.v[0]*s0+p.v[0]*.25,FY+p.v[1]*s0-6.5*s0*s0,p.v[2]*s0+p.v[2]*.25);dm.rotation.set(0,0,0);dm.scale.setScalar(on?p.s*(1-s0/.95):0);dm.updateMatrix();SP.setMatrixAt(i,dm.matrix)});SP.instanceMatrix.needsUpdate=true}
  // Kamera
  const im=ab?Math.exp(-nach*9)*.07:0,z=ab?ss(.25,1.6,nach):0;cam.position.set(.35+S(t*.5)*.18+im*S(t*88),3.15+z*.35+im*S(t*71),12.4-z*(sg<2?.2:1.2));cam.lookAt(0,2.35-z*.75,0);
- R.render(W,cam);g.drawImage(R.domElement,0,0);
+ R.render(W,cam);g.drawImage(R.domElement,0,0,1080,1920);
  const v=g.createRadialGradient(540,1050,620,540,960,1250);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.55)');g.fillStyle=v;g.fillRect(0,0,1080,1920);
  if(hook){const a=1;tx(FO.titel||F.titel,212,fit(FO.titel||F.titel,132,960),'#fff',a);tx('1 CUT  VS',328,70,'#dfe2ea',a);tx('10,000 CUTS',432,124,'#ffc53d',a)}
  else{const p=1+.12*Math.exp(-lt*12);tx(K[sg][2],300,138*p,sg==4?'#ffc53d':'#fff');if(sg>0&&!ab&&cnt>0)tx(cnt.toLocaleString('en-US')+' / '+K[sg][3].toLocaleString('en-US'),405,58,'#dfe2ea');

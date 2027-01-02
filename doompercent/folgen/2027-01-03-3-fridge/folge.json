@@ -1,0 +1,381 @@
+{
+ "titel": "YOUR FRIDGE WAKES UP",
+ "ort": {
+  "wand": "#f2c98a",
+  "wand2": "#f7e3bd",
+  "boden": "#b0764a",
+  "deko": [
+   [
+    "🪴",
+    130,
+    1260,
+    220
+   ],
+   [
+    "🕒",
+    880,
+    480,
+    170
+   ]
+  ]
+ },
+ "ton": -3,
+ "zeilen": [
+  {
+   "text": "Three in the morning.|Your *fridge* is breathing.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🧊",
+     "sagt": "HAAAH...",
+     "zittert": 1
+    },
+    {
+     "art": "held",
+     "mood": "worry",
+     "arme": "kopf"
+    }
+   ]
+  },
+  {
+   "text": "You only wanted|some *cheese*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "ok",
+     "hand": "🧀",
+     "dinge": [
+      "💤"
+     ]
+    }
+   ],
+   "odds": 93
+  },
+  {
+   "text": "Just one piece.|*Very quietly*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "hand": "🤫",
+     "dinge": [
+      "💤",
+      "🧀"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But the door opens|*by itself*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🚪",
+     "von": "vorne",
+     "z": 520
+    },
+    {
+     "art": "held",
+     "mood": "scream",
+     "arme": "hoch"
+    }
+   ],
+   "odds": 78
+  },
+  {
+   "text": "And the light inside|*looks at you*.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "👁️",
+     "sagt": "HELLO."
+    }
+   ]
+  },
+  {
+   "text": "The *milk* knows your name.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🥛",
+     "sagt": "HEY YOU.",
+     "zittert": 1
+    }
+   ]
+  },
+  {
+   "text": "There is a note|on the door. *One rule*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "hand": "📝"
+    }
+   ]
+  },
+  {
+   "text": "Never take|the *last piece*.",
+   "bilder": [
+    {
+     "art": "regel",
+     "nr": 1,
+     "text": "NEVER TAKE THE *LAST PIECE*",
+     "wer": "NIA",
+     "ding": "🧀"
+    }
+   ],
+   "odds": 66
+  },
+  {
+   "text": "You look at your hand.|It *is* the last piece.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "scream",
+     "hand": "🧀"
+    },
+    {
+     "art": "nah",
+     "ding": "🧀",
+     "sagt": "UH OH."
+    }
+   ],
+   "odds": 40
+  },
+  {
+   "text": "The fridge|is *not happy*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🧊",
+     "von": "vorne",
+     "wer": "NIA"
+    }
+   ]
+  },
+  {
+   "text": "It *roars*.|The neighbors turn on the light.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🧊",
+     "sagt": "ROAAAR!",
+     "zittert": 1
+    },
+    {
+     "art": "gefahr",
+     "ding": "🏠",
+     "von": "rechts",
+     "z": 480
+    }
+   ]
+  },
+  {
+   "text": "First come the *eggs*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🥚",
+     "von": "links",
+     "n": 9,
+     "wer": "NIA"
+    }
+   ],
+   "odds": 31
+  },
+  {
+   "text": "Then the *frozen peas*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🟢",
+     "von": "rechts",
+     "n": 14
+    }
+   ],
+   "odds": 24
+  },
+  {
+   "text": "They roll like *marbles*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "scream",
+     "arme": "seit",
+     "dinge": [
+      "🟢",
+      "🟢",
+      "🟢",
+      "🟢",
+      "🟢",
+      "🟢"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Your brother wakes up.|He has an *idea*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "ok",
+     "wer": "LEO",
+     "hand": "💡"
+    }
+   ]
+  },
+  {
+   "text": "Pull the *plug*!",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🔌",
+     "sagt": "PULL IT!"
+    },
+    {
+     "art": "held",
+     "mood": "scream",
+     "wer": "LEO",
+     "arme": "hoch"
+    }
+   ]
+  },
+  {
+   "text": "He pulls it.|And everything goes *quiet*.",
+   "bilder": [
+    {
+     "art": "gruppe",
+     "mood": "worry",
+     "wer": [
+      "LEO",
+      "NIA"
+     ],
+     "ort": {
+      "wand": "#2b2a4a",
+      "wand2": "#454372",
+      "boden": "#2a2238"
+     }
+    }
+   ],
+   "odds": 70
+  },
+  {
+   "text": "Too quiet.|Now the *ice cream* is melting.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🍦",
+     "von": "oben",
+     "n": 8
+    },
+    {
+     "art": "nah",
+     "ding": "🫠",
+     "sagt": "DRIP..."
+    }
+   ],
+   "odds": 19
+  },
+  {
+   "text": "And it was the only thing|keeping the *fish sticks* asleep.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🐟",
+     "von": "unten",
+     "n": 12,
+     "wer": "LEO"
+    }
+   ],
+   "odds": 8
+  },
+  {
+   "text": "Thirty of them.|And they are *hungry*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🐟",
+     "von": "vorne",
+     "n": 6,
+     "wer": "NIA"
+    }
+   ]
+  },
+  {
+   "text": "Eight percent.|Only *one* thing helps.",
+   "bilder": [
+    {
+     "art": "gruppe",
+     "mood": "scream",
+     "wer": [
+      "LEO",
+      "NIA"
+     ],
+     "arme": "hoch",
+     "dinge": [
+      "🐟",
+      "🐟",
+      "🍦"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Say *sorry*.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🙏",
+     "sagt": "SORRY!"
+    }
+   ]
+  },
+  {
+   "text": "You put the cheese back.|And close the door *gently*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "hand": "🧀"
+    },
+    {
+     "art": "nah",
+     "ding": "🧊",
+     "sagt": "GOOD NIGHT."
+    }
+   ],
+   "odds": 90
+  },
+  {
+   "text": "It purrs.|And then you hear|the *washing machine*.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🫧",
+     "sagt": "MY SOCKS!",
+     "zittert": 1
+    },
+    {
+     "art": "gruppe",
+     "mood": "scream",
+     "wer": [
+      "LEO",
+      "NIA"
+     ]
+    }
+   ],
+   "odds": 4
+  },
+  {
+   "text": "Did you ever take the last piece?|Follow, to survive the *next one*.",
+   "bilder": [
+    {
+     "art": "schluss",
+     "frage": "GUILTY OR NOT?",
+     "ab": 1.7
+    }
+   ]
+  }
+ ],
+ "pause": 0.46
+}

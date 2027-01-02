@@ -1,0 +1,423 @@
+{
+ "titel": "THE DOOR THAT EATS THOUGHTS",
+ "ton": 0,
+ "zeilen": [
+  {
+   "text": "Something in your house|*eats your thoughts*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "schock",
+     "denk": "🔑",
+     "dann": [
+      1.1,
+      "schock",
+      "?"
+     ],
+     "ding": "🚪"
+    }
+   ]
+  },
+  {
+   "text": "You walk into the kitchen.|And you have *no idea why*.",
+   "bilder": [
+    {
+     "art": "du",
+     "lauf": 1,
+     "denk": "🔑",
+     "ding": "🍳"
+    },
+    {
+     "art": "du",
+     "mood": "schock",
+     "denk": "?",
+     "ding": "🍳"
+    }
+   ]
+  },
+  {
+   "text": "You open the fridge.|You close the fridge.|*Still nothing*.",
+   "bilder": [
+    {
+     "art": "du",
+     "ding": "🧀",
+     "denk": "?"
+    },
+    {
+     "art": "du",
+     "mood": "traurig",
+     "denk": "?",
+     "arm": 1
+    }
+   ]
+  },
+  {
+   "text": "You blame your memory.|*Poor brain*.",
+   "bilder": [
+    {
+     "art": "hirn",
+     "mood": "ups",
+     "sagt": "BAD MEMORY?",
+     "rot": 1
+    }
+   ]
+  },
+  {
+   "text": "But scientists had|*three suspects*.",
+   "bilder": [
+    {
+     "art": "reihe",
+     "wer": [
+      [
+       "📱",
+       "YOUR PHONE"
+      ],
+      [
+       "👴",
+       "YOUR AGE"
+      ],
+      [
+       "?",
+       "???"
+      ]
+     ],
+     "weg": null
+    }
+   ]
+  },
+  {
+   "text": "Your *age*?|But kids do it too.",
+   "bilder": [
+    {
+     "art": "gegen",
+     "links": [
+      "👴",
+      "GRANDPA"
+     ],
+     "rechts": [
+      "🧒",
+      "KID"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The *phone* looks guilty.|It always does.",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "📱",
+     "sagt": "NOT ME!",
+     "augen": 900
+    }
+   ]
+  },
+  {
+   "text": "They asked people to carry things|through a *video game*.",
+   "bilder": [
+    {
+     "art": "du",
+     "denk": "📦",
+     "ding": "🎮"
+    },
+    {
+     "art": "fluss",
+     "dinge": [
+      "📦",
+      "🧊",
+      "🔑",
+      "🧸",
+      "📦"
+     ]
+    }
+   ],
+   "quelle": "UNIVERSITY OF NOTRE DAME, 2011"
+  },
+  {
+   "text": "Pick up a box.|*Hide it*. Walk on.|What was in it?",
+   "bilder": [
+    {
+     "art": "fluss",
+     "dinge": [
+      "📦",
+      "📦",
+      "📦"
+     ]
+    },
+    {
+     "art": "du",
+     "denk": "?",
+     "ding": "📦"
+    }
+   ]
+  },
+  {
+   "text": "Same distance.|But some people walked|through a *door*.",
+   "bilder": [
+    {
+     "art": "gegen",
+     "links": [
+      "🛋️",
+      "SAME ROOM"
+     ],
+     "rechts": [
+      "🚪",
+      "NEW ROOM"
+     ],
+     "sieger": 1,
+     "ab": 1.6
+    }
+   ]
+  },
+  {
+   "text": "Guess who *forgot more*?",
+   "bilder": [
+    {
+     "art": "reihe",
+     "wer": [
+      [
+       "🛋️",
+       "SAME ROOM"
+      ],
+      [
+       "🚪",
+       "NEW ROOM"
+      ],
+      [
+       "?",
+       "YOU?"
+      ]
+     ],
+     "weg": [
+      1.0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It was *the door*.",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "🚪",
+     "sagt": "GUILTY!",
+     "augen": 900
+    }
+   ]
+  },
+  {
+   "text": "The thing you touch|*every single day*.",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "❓",
+     "sagt": "ANY IDEA?"
+    }
+   ]
+  },
+  {
+   "text": "Your brain cuts your day|into *little chapters*.",
+   "bilder": [
+    {
+     "art": "hirn",
+     "dinge": [
+      "📖",
+      "📕",
+      "📗",
+      "📘"
+     ],
+     "arm": 1
+    }
+   ]
+  },
+  {
+   "text": "But why would a door|*steal* anything?",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "skeptisch",
+     "denk": "🚪"
+    },
+    {
+     "art": "hirn",
+     "mood": "ups",
+     "sagt": "NOT MY FAULT",
+     "dinge": [
+      "🔑"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A new room?|*New chapter*.",
+   "bilder": [
+    {
+     "art": "du",
+     "lauf": 1,
+     "denk": "📖",
+     "ding": "🚪"
+    }
+   ]
+  },
+  {
+   "text": "And the old one|gets *put away*.",
+   "bilder": [
+    {
+     "art": "fluss",
+     "dinge": [
+      "🔑",
+      "📖",
+      "💭",
+      "📕"
+     ],
+     "raus": 1,
+     "sagt": "FILED AWAY"
+    }
+   ]
+  },
+  {
+   "text": "That is *smart*.|You cannot carry everything.",
+   "bilder": [
+    {
+     "art": "hirn",
+     "dinge": [
+      "🎒",
+      "🧳",
+      "📦",
+      "🛒"
+     ],
+     "arm": 1
+    }
+   ]
+  },
+  {
+   "text": "They even walked *back*|to the first room.",
+   "bilder": [
+    {
+     "art": "du",
+     "lauf": 1,
+     "denk": "🔙",
+     "ding": "🛋️"
+    }
+   ]
+  },
+  {
+   "text": "It *didn't help*.",
+   "bilder": [
+    {
+     "art": "du",
+     "mood": "traurig",
+     "denk": "?",
+     "arm": 1
+    }
+   ]
+  },
+  {
+   "text": "The chapter|was already *closed*.",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "📕",
+     "sagt": "THE END"
+    }
+   ]
+  },
+  {
+   "text": "Later, other scientists|tested it again.|And often, *nothing happened*.",
+   "bilder": [
+    {
+     "art": "gegen",
+     "links": [
+      "🧪",
+      "2011"
+     ],
+     "rechts": [
+      "🔬",
+      "2021"
+     ]
+    },
+    {
+     "art": "hirn",
+     "mood": "ups",
+     "dinge": [
+      "🔑",
+      "📦",
+      "🧸"
+     ],
+     "sagt": "NO EFFECT?",
+     "rot": 1
+    }
+   ],
+   "quelle": "BOND UNIVERSITY, 2021"
+  },
+  {
+   "text": "Only when the head|was already *full*.",
+   "bilder": [
+    {
+     "art": "fluss",
+     "dinge": [
+      "📅",
+      "🎵",
+      "🍕",
+      "📞",
+      "💬",
+      "🛒"
+     ],
+     "sagt": "TOO FULL!"
+    }
+   ]
+  },
+  {
+   "text": "Say it *out loud*|before you go. Keys. Keys. Keys.",
+   "bilder": [
+    {
+     "art": "du",
+     "lauf": 1,
+     "denk": "🔑",
+     "ding": "🚪"
+    },
+    {
+     "art": "hirn",
+     "dinge": [
+      "🔑",
+      "🔑",
+      "🔑",
+      "🔑"
+     ],
+     "arm": 1
+    }
+   ]
+  },
+  {
+   "text": "So it is not the door.|It is the door,|*plus everything else*.",
+   "bilder": [
+    {
+     "art": "enthuellt",
+     "ding": "🤯",
+     "sagt": "DOOR + BUSY BRAIN"
+    }
+   ]
+  },
+  {
+   "text": "Be honest.|What did *you* come here for?",
+   "bilder": [
+    {
+     "art": "schluss",
+     "frage": "WHY DID YOU COME HERE?"
+    }
+   ]
+  },
+  {
+   "text": "Follow, before you walk|through the *next door*.",
+   "bilder": [
+    {
+     "art": "schluss",
+     "frage": "WHY DID YOU COME HERE?",
+     "ab": 0.1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "titel": "GRAVITY TURNS OFF AT SCHOOL",
+ "ort": {
+  "art": "schule"
+ },
+ "ton": 0,
+ "zeilen": [
+  {
+   "text": "Gravity just *turned off*.|In the middle of *math class*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "scream",
+     "kopf": 1,
+     "arme": "hoch",
+     "dinge": [
+      "📚",
+      "✏️",
+      "🍎",
+      "🪑",
+      "🎒",
+      "📐"
+     ]
+    },
+    {
+     "art": "gruppe",
+     "mood": "scream",
+     "dinge": [
+      "📚",
+      "✏️",
+      "🪑"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobody did *anything*.|We think.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "arme": "kopf",
+     "dinge": [
+      "❓",
+      "📚"
+     ]
+    },
+    {
+     "art": "hamster"
+    }
+   ]
+  },
+  {
+   "text": "Three kids. One teacher.|And one *hamster*.",
+   "bilder": [
+    {
+     "art": "gruppe",
+     "mood": "worry",
+     "wer": [
+      "LEO",
+      "NIA",
+      "MIN",
+      "TEA"
+     ]
+    },
+    {
+     "art": "hamster"
+    }
+   ],
+   "odds": 92
+  },
+  {
+   "text": "The ceiling is soft.|So that part is *fine*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "ok",
+     "wer": "LEO",
+     "kopf": 1,
+     "dinge": [
+      "☁️",
+      "🎒"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Min is *swimming*|through the air.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "ok",
+     "wer": "MIN",
+     "arme": "hoch",
+     "dinge": [
+      "🐟",
+      "💨",
+      "✏️"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The teacher has|only *one rule*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "wer": "TEA",
+     "arme": "zeigt",
+     "dinge": [
+      "📚",
+      "☕"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Do *not* open|the window.",
+   "bilder": [
+    {
+     "art": "regel",
+     "nr": 1,
+     "text": "DO NOT OPEN THE *WINDOW*",
+     "ding": "🪟"
+    }
+   ],
+   "odds": 80
+  },
+  {
+   "text": "Because outside,|there *is* no ceiling.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "☁️",
+     "von": "unten",
+     "n": 7
+    },
+    {
+     "art": "nah",
+     "ding": "🌌",
+     "sagt": "NO CEILING!"
+    }
+   ]
+  },
+  {
+   "text": "Only sky. And then|*even more sky*.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "🌍",
+     "sagt": "BYE BYE!"
+    }
+   ]
+  },
+  {
+   "text": "The hamster|did *not* listen.",
+   "bilder": [
+    {
+     "art": "hamster",
+     "ding": "🪟"
+    },
+    {
+     "art": "nah",
+     "ding": "🪟",
+     "sagt": "CLICK.",
+     "zittert": 1
+    }
+   ],
+   "odds": 41
+  },
+  {
+   "text": "The window is *open*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "💨",
+     "von": "links",
+     "n": 9,
+     "wer": "MIN"
+    }
+   ],
+   "odds": 25
+  },
+  {
+   "text": "First goes the *homework*.|Nobody is sad.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "📄",
+     "von": "unten",
+     "n": 9
+    },
+    {
+     "art": "gruppe",
+     "mood": "ok",
+     "arme": "hoch"
+    }
+   ]
+  },
+  {
+   "text": "The *whiteboard* waves goodbye.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🖼️",
+     "von": "links",
+     "z": 560
+    },
+    {
+     "art": "held",
+     "mood": "worry",
+     "wer": "TEA",
+     "arme": "hoch"
+    }
+   ]
+  },
+  {
+   "text": "Then the *desks*.|Then the *piano*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🪑",
+     "von": "links",
+     "n": 6
+    },
+    {
+     "art": "gefahr",
+     "ding": "🎹",
+     "von": "links",
+     "z": 620
+    }
+   ],
+   "odds": 18
+  },
+  {
+   "text": "Then *Leo*.",
+   "bilder": [
+    {
+     "art": "gruppe",
+     "mood": "scream",
+     "weg": [
+      0.5,
+      null,
+      null
+     ]
+    }
+   ],
+   "odds": 9
+  },
+  {
+   "text": "The last thing he says:|I left my *sandwich* inside.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "scream",
+     "wer": "LEO",
+     "arme": "hoch",
+     "dinge": [
+      "🥪",
+      "☁️"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nia grabs his foot.|The teacher grabs *Nia*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "scream",
+     "arme": "hoch",
+     "dinge": [
+      "👟"
+     ]
+    },
+    {
+     "art": "held",
+     "mood": "scream",
+     "wer": "TEA",
+     "arme": "hoch",
+     "dinge": [
+      "☕"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And the hamster grabs...|*nothing*. He is a hamster.",
+   "bilder": [
+    {
+     "art": "hamster",
+     "still": 1
+    }
+   ],
+   "odds": 3
+  },
+  {
+   "text": "Three percent.|They need something *heavy*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "arme": "kopf",
+     "dinge": [
+      "❓",
+      "❓",
+      "❓"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A *locker*? Gone.|A *teacher*? Too light.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🗄️",
+     "von": "rechts"
+    },
+    {
+     "art": "held",
+     "mood": "worry",
+     "wer": "TEA",
+     "dinge": [
+      "⚖️"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then Nia sees it.|The heaviest thing|in the *whole school*.",
+   "bilder": [
+    {
+     "art": "held",
+     "mood": "worry",
+     "lx": 1,
+     "arme": "zeigt"
+    },
+    {
+     "art": "nah",
+     "ding": "❔",
+     "zittert": 1
+    }
+   ]
+  },
+  {
+   "text": "It is her *math book*.",
+   "bilder": [
+    {
+     "art": "nah",
+     "ding": "📕",
+     "sagt": "1,200 PAGES",
+     "zittert": 0
+    }
+   ],
+   "odds": 64
+  },
+  {
+   "text": "They hold on to it.|And slowly, they *sink*.",
+   "bilder": [
+    {
+     "art": "gruppe",
+     "mood": "ok",
+     "arme": "halt",
+     "dinge": [
+      "📕"
+     ]
+    }
+   ],
+   "odds": 88
+  },
+  {
+   "text": "Gravity comes back.|And so does the *piano*.",
+   "bilder": [
+    {
+     "art": "gefahr",
+     "ding": "🎹",
+     "von": "oben",
+     "z": 640
+    },
+    {
+     "art": "gruppe",
+     "mood": "scream",
+     "lx": 0
+    }
+   ],
+   "odds": 1
+  },
+  {
+   "text": "Would you hold the book,|or *follow Leo*?",
+   "bilder": [
+    {
+     "art": "schluss",
+     "frage": "BOOK OR WINDOW?"
+    }
+   ]
+  },
+  {
+   "text": "Follow, to survive|the *next one*.",
+   "bilder": [
+    {
+     "art": "schluss",
+     "frage": "BOOK OR WINDOW?",
+     "ab": 0.1
+    }
+   ]
+  }
+ ],
+ "pause": 0.46
+}

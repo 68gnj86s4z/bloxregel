@@ -1,0 +1,227 @@
+{
+ "block": {
+  "dauer": 12.5,
+  "schlag": [
+   0.55,
+   1.3,
+   2.0,
+   2.65,
+   3.25,
+   3.8,
+   4.3,
+   4.75
+  ],
+  "licht": 8.25
+ },
+ "baum": {
+  "dauer": 14,
+  "licht": 11.3,
+  "klang": [
+   [
+    4.2,
+    "wusch"
+   ],
+   [
+    6.5,
+    "dumpf"
+   ],
+   [
+    9.9,
+    "wachsen"
+   ]
+  ]
+ },
+ "treppe": {
+  "dauer": 13,
+  "licht": 8.0,
+  "klang": [
+   [
+    6.3,
+    "krach"
+   ],
+   [
+    3.8,
+    "wusch"
+   ]
+  ]
+ },
+ "kette": {
+  "dauer": 14,
+  "licht": 10.6,
+  "klang": [
+   [
+    6.3,
+    "krach"
+   ]
+  ]
+ },
+ "graben": {
+  "dauer": 13,
+  "schlag": [
+   0.8,
+   1.0,
+   1.7,
+   2.4,
+   2.6,
+   3.5,
+   3.8,
+   4.4,
+   5.2,
+   6.6,
+   9.4
+  ],
+  "licht": 9.7
+ },
+ "regen": {
+  "dauer": 11.8,
+  "licht": 9.5,
+  "klang": [
+   [
+    0,
+    "regen"
+   ],
+   [
+    2.2,
+    "wusch"
+   ]
+  ]
+ },
+ "fallen": {
+  "dauer": 11.8,
+  "licht": 9.2,
+  "klang": [
+   [
+    1.1,
+    "krach"
+   ],
+   [
+    4.1,
+    "krach"
+   ],
+   [
+    6.6,
+    "krach"
+   ],
+   [
+    2.9,
+    "wusch"
+   ],
+   [
+    5.5,
+    "wusch"
+   ],
+   [
+    7.5,
+    "wusch"
+   ]
+  ]
+ },
+ "luecke": {
+  "dauer": 11.8,
+  "licht": 9.5,
+  "klang": [
+   [
+    1.3,
+    "wusch"
+   ],
+   [
+    4.5,
+    "dumpf"
+   ]
+  ]
+ },
+ "zusammen": {
+  "dauer": 12.5,
+  "licht": 8.5,
+  "klang": [
+   [
+    2,
+    "plopp"
+   ],
+   [
+    5.6,
+    "rollen"
+   ],
+   [
+    7.1,
+    "dumpf"
+   ]
+  ]
+ },
+ "last": {
+  "dauer": 10.5,
+  "licht": 7.4,
+  "klang": [
+   [
+    1.5,
+    "dumpf"
+   ],
+   [
+    1.9,
+    "dumpf"
+   ],
+   [
+    2.9,
+    "dumpf"
+   ],
+   [
+    3.5,
+    "dumpf"
+   ],
+   [
+    4.3,
+    "dumpf"
+   ],
+   [
+    5.1,
+    "dumpf"
+   ],
+   [
+    5.7,
+    "dumpf"
+   ],
+   [
+    6.3,
+    "krach"
+   ]
+  ]
+ },
+ "wand": {
+  "dauer": 12.5,
+  "schlag": [
+   1.0,
+   2.2,
+   3.4,
+   4.6
+  ],
+  "licht": 10.5,
+  "klang": [
+   [
+    7.0,
+    "wachsen"
+   ]
+  ]
+ },
+ "teilen": {
+  "dauer": 11,
+  "licht": 7.5,
+  "klang": [
+   [
+    2.2,
+    "glanz"
+   ],
+   [
+    3.1,
+    "dumpf"
+   ],
+   [
+    4.2,
+    "glanz"
+   ],
+   [
+    6.2,
+    "glanz"
+   ]
+  ]
+ }
+}

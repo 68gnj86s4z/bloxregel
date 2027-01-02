@@ -32,10 +32,10 @@ for i,w,b,say,g,c in L:
     sid,sp,pi,want,eq=CA[w];h=hashlib.md5(f'{sid}{sp}{pi}{want}{eq}{say}v2'.encode()).hexdigest()[:12];f=f'{C}/v_{h}.wav'
     if not os.path.exists(f):
         sprich,hoer,leben=laden();best=None
-        for k in range(5):
+        for k in range(3):
             x,sr=sprich(say,sid,sp/pi*[1,1.05,.95,1.1,1][k]);x=trim(x,sr);ok=difflib.SequenceMatcher(None,n(say),n(hoer(x,sr))).ratio();pv=leben(x,sr);sc=ok*3-.12*abs(pv-want)
             if best is None or sc>best[0]:best=(sc,x,sr,ok)
-            if ok>.97 and abs(pv-want)<1:break
+            if ok>.97 and abs(pv-want)<1.6:break
         if best[3]<.8:warn.append(f'{i}: schlecht verstanden ({best[3]:.2f}), Text anders schreiben')
         q=f+'.roh.wav';sf.write(q,best[1],best[2]);subprocess.run(['ffmpeg','-y','-loglevel','error','-i',q,'-af',f'asetrate={int(best[2]*pi)},aresample=48000,{EQ[eq]},deesser=i=0.3,acompressor=threshold=-22dB:ratio=3:attack=5:release=90:makeup=3,loudnorm=I=-15:TP=-1.5,aresample=48000','-ac','1',f],check=True);os.remove(q)
     a,sr=sf.read(f);l=len(a)/sr;t+=g;m_=sr//30;r=[float(np.sqrt((a[j:j+m_]**2).mean())) for j in range(0,len(a),m_)];m=max(r)

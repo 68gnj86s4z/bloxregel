@@ -1,0 +1,236 @@
+{
+ "titel": [
+  "100 DAYS OF RUNNING",
+  ""
+ ],
+ "pille": "",
+ "nachlauf": 1.3,
+ "musik": [],
+ "sfx": [],
+ "stimmen": {
+  "DIS": [
+   7,
+   1.12,
+   1.0,
+   3.5,
+   "klar"
+  ],
+  "EXC": [
+   9,
+   1.0,
+   1.04,
+   4,
+   "comic"
+  ]
+ },
+ "zeilen": [
+  [
+   "h0",
+   "ERZ",
+   "He said he would run for 100 days.",
+   "He said he would run for one hundred days.",
+   0.12,
+   ""
+  ],
+  [
+   "h1",
+   "ERZ",
+   "The reason is waiting behind the door.",
+   "The reason is waiting behind the door.",
+   0.15,
+   ""
+  ],
+  [
+   "x0",
+   "EXC",
+   "It is five in the morning. Are you crazy?",
+   "It is five in the morning. Are you crazy?",
+   0.25,
+   ""
+  ],
+  [
+   "k0",
+   "DIS",
+   "A little bit.",
+   "A little bit.",
+   0.55,
+   ""
+  ],
+  [
+   "x1",
+   "EXC",
+   "Your shoes are still wet!",
+   "Your shoes are still wet!",
+   1.25,
+   ""
+  ],
+  [
+   "k1",
+   "DIS",
+   "So is the road.",
+   "So is the road.",
+   0.55,
+   ""
+  ],
+  [
+   "x2",
+   "EXC",
+   "Breakfast first. Look, donuts!",
+   "Breakfast first. Look, donuts!",
+   1.25,
+   ""
+  ],
+  [
+   "k2",
+   "DIS",
+   "After the run.",
+   "After the run.",
+   0.55,
+   ""
+  ],
+  [
+   "x3",
+   "EXC",
+   "It is freezing out there!",
+   "It is freezing out there!",
+   1.25,
+   ""
+  ],
+  [
+   "k3",
+   "DIS",
+   "Then I run faster.",
+   "Then I run faster.",
+   0.55,
+   ""
+  ],
+  [
+   "x4",
+   "EXC",
+   "Just take the scooter!",
+   "Just take the scooter!",
+   1.25,
+   ""
+  ],
+  [
+   "k4",
+   "DIS",
+   "My legs still work.",
+   "My legs still work.",
+   0.55,
+   ""
+  ],
+  [
+   "x5",
+   "EXC",
+   "Now it is too hot!",
+   "Now it is too hot!",
+   1.25,
+   ""
+  ],
+  [
+   "k5",
+   "DIS",
+   "You said that about the cold.",
+   "You said that about the cold.",
+   0.55,
+   ""
+  ],
+  [
+   "x6",
+   "EXC",
+   "Your legs hurt. Lie down!",
+   "Your legs hurt. Lie down!",
+   1.25,
+   ""
+  ],
+  [
+   "k6",
+   "DIS",
+   "They hurt less every day.",
+   "They hurt less every day.",
+   0.55,
+   ""
+  ],
+  [
+   "x7",
+   "EXC",
+   "You will never win a race!",
+   "You will never win a race!",
+   1.25,
+   ""
+  ],
+  [
+   "k7",
+   "DIS",
+   "I am not racing.",
+   "I am not racing.",
+   0.55,
+   ""
+  ],
+  [
+   "f0",
+   "EXC",
+   "You are too slow. Go home.",
+   "You are too slow. Go home.",
+   1.0,
+   ""
+  ],
+  [
+   "f1",
+   "ERZ",
+   "Day 66. His legs said no.",
+   "Day sixty six. His legs said no. For a moment, he listened.",
+   0.5,
+   ""
+  ],
+  [
+   "r0",
+   "DIS",
+   "Slow is still moving.",
+   "Slow is still moving.",
+   0.9,
+   ""
+  ],
+  [
+   "v0",
+   "DIS",
+   "Out of my way!",
+   "Out of my way!",
+   3.6,
+   ""
+  ],
+  [
+   "z0",
+   "ERZ",
+   "Day 100. Something was barking.",
+   "Day one hundred. Something behind the door was barking.",
+   1.3,
+   ""
+  ],
+  [
+   "e0",
+   "ERZ",
+   "a",
+   "His dog! Now he can finally keep up.",
+   0.75,
+   ""
+  ],
+  [
+   "e1",
+   "ERZ",
+   "b",
+   "Would you climb, or cave?",
+   0.45,
+   ""
+  ],
+  [
+   "e2",
+   "ERZ",
+   "c",
+   "Follow, and start day one tomorrow.",
+   0.45,
+   ""
+  ]
+ ]
+}

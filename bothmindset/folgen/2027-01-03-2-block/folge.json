@@ -1,0 +1,14 @@
+{
+ "szenen": [
+  "block",
+  "baum",
+  "treppe",
+  "kette"
+ ],
+ "haken": "ONE OF THEM IS WRONG",
+ "ton": 2,
+ "frage": [
+  "HARD WAY OR",
+  "SMART WAY?"
+ ]
+}
