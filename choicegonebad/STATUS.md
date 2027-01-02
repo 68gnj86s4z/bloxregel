@@ -5,3 +5,4 @@
 - Nicht speziell für Kinder (gilt für alle Videos). KI-Stimmen.
 - Nur Gratis-Werkzeuge. Nie Composio-Guthaben oder OpenArt-Credits.
 - Folge 1 (folge-1/ und folgen/2027-01-02-1-tuer sind dieselbe) hat Tymon am 2.1. gesehen und freigegeben; so sollen alle aussehen und klingen.
+- WICHTIG gegen Doppelposts: Am 2.1.2027 postet die tägliche Aufgabe «ChoiceGoneBad: Posten um 12, 16 und 19 Uhr» NICHTS. Den Post von 19:00 macht allein die einmalige Aufgabe. Ab 3.1.2027 gilt der normale Ablauf.
